@@ -1,0 +1,51 @@
+{
+ "S1": {
+  "what": "precision >=1000 m2 model-positive (p>=0.95)",
+  "n": 125,
+  "rate": 0.912,
+  "ci95": [
+   0.849,
+   0.95
+  ],
+  "area_rate": 0.956,
+  "population": 5524
+ },
+ "S2": {
+  "what": "hidden positives >=1000 m2 model-negative (p<0.25)",
+  "n": 50,
+  "rate": 0.12,
+  "ci95": [
+   0.056,
+   0.238
+  ],
+  "area_rate": 0.171,
+  "population": 2920
+ },
+ "S3": {
+  "what": "precision 500-1000 m2 model-positive (p>=0.5)",
+  "n": 75,
+  "rate": 0.76,
+  "ci95": [
+   0.652,
+   0.842
+  ],
+  "area_rate": 0.756,
+  "population": 942
+ },
+ "S4": {
+  "what": "hidden positives 500-1000 m2 model-negative (p<0.5)",
+  "n": 50,
+  "rate": 0.12,
+  "ci95": [
+   0.056,
+   0.238
+  ],
+  "area_rate": 0.14,
+  "population": 2065
+ },
+ "national_ha": {
+  "product": 12886,
+  "audit_corrected": 12599,
+  "cbs_2025_cultivated_glass": 10029
+ }
+}
