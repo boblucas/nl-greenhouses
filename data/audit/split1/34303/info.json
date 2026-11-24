@@ -1,0 +1,9 @@
+{
+ "oid": 34303,
+ "area_m2": 10172,
+ "n_superpixels": 94,
+ "gsd_m": 0.163,
+ "province": "Zeeland",
+ "gemeente": "Kapelle",
+ "earlier_votes": "Nursery greenhouse complex, all covered, same as 2025, AHN flat (newer). N ~55 % multi-span bays with smooth sagging panels, no glazing bars (likely plastic_greenhouse, diffuse); S block: N half ~25 % greenhouse with pane grid (glass_greenhouse, clear/whitewashed), S end ~20 % smooth white bays like the N block. Split uncertain - N block could be whitewashed glass. | Nursery site, both parts newer than AHN, same as 2025. N ~55 %: wide-span block with arched bays whose cover sags between trusses (looks like double foil, plastic greenhouse, diffuse); S ~45 %: Venlo glass greenhouse (pane grid, light whitewash) with a whiter wide-span strip at its S end. If N block is glass after all, the whole area is one clean glass greenhouse. | nursery greenhouses, all covered: N ~55 % block of arched wide-span bays with milky bluish segmented panels (polycarbonate/foil, plastic_greenhouse, diffuse); S block ~45 %: its N half Venlo glass grid (glass_greenhouse, clear-ish), its S half white ridged roof (whitewashed glass or plastic); AHN flat everywhere (newer than AHN)"
+}

@@ -1,0 +1,67 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/80780ned/$metadata#Cbs.OData.WebAPI.TypedDataSet&$select=RegioS,TuinbouwOnderGlas_6,TuinbouwOnderGlas_17","value":[
+    {
+      "RegioS":"NL01  ","TuinbouwOnderGlas_6":1002892,"TuinbouwOnderGlas_17":3031
+    },{
+      "RegioS":"LD01  ","TuinbouwOnderGlas_6":28707,"TuinbouwOnderGlas_17":104
+    },{
+      "RegioS":"LD02  ","TuinbouwOnderGlas_6":128324,"TuinbouwOnderGlas_17":412
+    },{
+      "RegioS":"LD03  ","TuinbouwOnderGlas_6":612835,"TuinbouwOnderGlas_17":1741
+    },{
+      "RegioS":"LD04  ","TuinbouwOnderGlas_6":233026,"TuinbouwOnderGlas_17":774
+    },{
+      "RegioS":"PV20  ","TuinbouwOnderGlas_6":5734,"TuinbouwOnderGlas_17":34
+    },{
+      "RegioS":"PV21  ","TuinbouwOnderGlas_6":8150,"TuinbouwOnderGlas_17":23
+    },{
+      "RegioS":"PV22  ","TuinbouwOnderGlas_6":14824,"TuinbouwOnderGlas_17":47
+    },{
+      "RegioS":"PV23  ","TuinbouwOnderGlas_6":15765,"TuinbouwOnderGlas_17":57
+    },{
+      "RegioS":"PV24  ","TuinbouwOnderGlas_6":42548,"TuinbouwOnderGlas_17":58
+    },{
+      "RegioS":"PV25  ","TuinbouwOnderGlas_6":70011,"TuinbouwOnderGlas_17":297
+    },{
+      "RegioS":"PV26  ","TuinbouwOnderGlas_6":8201,"TuinbouwOnderGlas_17":46
+    },{
+      "RegioS":"PV27  ","TuinbouwOnderGlas_6":101810,"TuinbouwOnderGlas_17":331
+    },{
+      "RegioS":"PV28  ","TuinbouwOnderGlas_6":473159,"TuinbouwOnderGlas_17":1297
+    },{
+      "RegioS":"PV29  ","TuinbouwOnderGlas_6":29666,"TuinbouwOnderGlas_17":67
+    },{
+      "RegioS":"PV30  ","TuinbouwOnderGlas_6":147034,"TuinbouwOnderGlas_17":496
+    },{
+      "RegioS":"PV31  ","TuinbouwOnderGlas_6":85992,"TuinbouwOnderGlas_17":278
+    },{
+      "RegioS":"LG01  ","TuinbouwOnderGlas_6":9832,"TuinbouwOnderGlas_17":18
+    },{
+      "RegioS":"LG02  ","TuinbouwOnderGlas_6":18250,"TuinbouwOnderGlas_17":62
+    },{
+      "RegioS":"LG03  ","TuinbouwOnderGlas_6":13567,"TuinbouwOnderGlas_17":52
+    },{
+      "RegioS":"LG04  ","TuinbouwOnderGlas_6":6929,"TuinbouwOnderGlas_17":79
+    },{
+      "RegioS":"LG05  ","TuinbouwOnderGlas_6":3665,"TuinbouwOnderGlas_17":25
+    },{
+      "RegioS":"LG06  ","TuinbouwOnderGlas_6":70722,"TuinbouwOnderGlas_17":74
+    },{
+      "RegioS":"LG07  ","TuinbouwOnderGlas_6":515872,"TuinbouwOnderGlas_17":1500
+    },{
+      "RegioS":"LG08  ","TuinbouwOnderGlas_6":2447,"TuinbouwOnderGlas_17":22
+    },{
+      "RegioS":"LG09  ","TuinbouwOnderGlas_6":6114,"TuinbouwOnderGlas_17":43
+    },{
+      "RegioS":"LG10  ","TuinbouwOnderGlas_6":71411,"TuinbouwOnderGlas_17":265
+    },{
+      "RegioS":"LG11  ","TuinbouwOnderGlas_6":79785,"TuinbouwOnderGlas_17":176
+    },{
+      "RegioS":"LG12  ","TuinbouwOnderGlas_6":40885,"TuinbouwOnderGlas_17":182
+    },{
+      "RegioS":"LG13  ","TuinbouwOnderGlas_6":163367,"TuinbouwOnderGlas_17":529
+    },{
+      "RegioS":"LG14  ","TuinbouwOnderGlas_6":44,"TuinbouwOnderGlas_17":4
+    }
+  ]
+}

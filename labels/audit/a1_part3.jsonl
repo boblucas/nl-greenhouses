@@ -1,0 +1,29 @@
+{"item": 120, "decision": "not", "note": "grass strip beside greenhouse; AHN black"}
+{"item": 121, "decision": "not", "note": "smooth white roof strip with PV panels (opaque roof evidence); AHN black, likely newer than AHN"}
+{"item": 122, "decision": "not", "note": "edge of opaque white-roofed hall/shed, not glazing"}
+{"item": 123, "decision": "greenhouse", "note": "corner of ribbed glass greenhouse below the white hall; AHN speckled"}
+{"item": 124, "decision": "not", "note": "red/brown tiled roof of a building at greenhouse edge"}
+{"item": 125, "decision": "greenhouse", "note": "glazed gridded greenhouse at right edge behind sheds; AHN speckled"}
+{"item": 126, "decision": "not", "note": "shadow and small box beside greenhouse side wall; AHN black"}
+{"item": 127, "decision": "not", "note": "paved path/shadow strip along greenhouse; AHN black"}
+{"item": 128, "decision": "not", "note": "dark gap strip between two greenhouse blocks; AHN black"}
+{"item": 129, "decision": "not", "note": "tan corrugated opaque roof of a shed/hall"}
+{"item": 130, "decision": "not", "note": "dark gap/gutter strip between greenhouse blocks; AHN black"}
+{"item": 131, "decision": "not", "note": "dark gap strip between greenhouse blocks; AHN black"}
+{"item": 132, "decision": "ambiguous", "note": "smooth white multi-span roof, separated from glass greenhouse by ditch, next to PV array; could be foil greenhouse or hall; AHN interior black"}
+{"item": 133, "decision": "greenhouse", "note": "smooth white multi-span attached to glass greenhouse, no sheet joints/PV visible; WINDOWS rule treats as greenhouse (foil/whitewash), provisional"}
+{"item": 134, "decision": "not", "note": "white multi-span with transverse sheet joints and roof fixtures casting triangular shadows: looks like opaque hall roof attached to greenhouse; moderate confidence"}
+{"item": 135, "decision": "greenhouse", "note": "glazed roof of ~17x23 m greenhouse (beside white strip); not hobby-size"}
+{"item": 136, "decision": "greenhouse", "note": "glazed roof inside glass greenhouse (some dirty/odd panes); AHN speckled"}
+{"item": 137, "decision": "not", "note": "greenhouse wall shadow on grass bank beside ditch; AHN black"}
+{"item": 138, "decision": "not", "note": "greenhouse wall shadow on grass strip along ditch; AHN black"}
+{"item": 139, "decision": "greenhouse", "note": "top edge of glazed greenhouse spans next to PV-roofed hall, small part of gap; AHN black (newer than AHN); moderate confidence"}
+{"item": 140, "decision": "not", "note": "flat grey-green gap/connector between PV hall and greenhouse plus dirt at greenhouse corner; only a sliver of glazing; AHN black"}
+{"item": 141, "decision": "not", "note": "dirt/ground strip along greenhouse side wall; AHN black"}
+{"item": 142, "decision": "ambiguous", "note": "flat light grid of rectangular panels between dark-roofed building and whitewashed greenhouse; could be whitewashed glass roof or light PV/skylight panels; AHN black (newer than AHN)"}
+{"item": 143, "decision": "greenhouse", "note": "outer glazed span edge of greenhouse, glazing bars visible, thin grass sliver; AHN speckled"}
+{"item": 144, "decision": "greenhouse", "note": "outer glazed column of greenhouse, glazing bars visible; AHN partly speckled"}
+{"item": 145, "decision": "not", "note": "dark alley/shadow beside greenhouse wall; AHN black"}
+{"item": 146, "decision": "ambiguous", "note": "large smooth white multi-span (no glazing bars) with roof boxes/hatches along one line, glazed-looking side walls, separated from glass greenhouse by a gap; foil/whitewashed greenhouse vs hall; AHN interior black"}
+{"item": 147, "decision": "ambiguous", "note": "two white multi-span roofs with regular dark rectangular panes (whitewashed glass vs skylights in opaque roof) plus a sliver of dark opaque roof; AHN interior black"}
+{"item": 148, "decision": "ambiguous", "note": "glass-roofed section (~12x7 m) attached to a farm hall beside a terrace with tables; glazed but may be a conservatory/hospitality glass room rather than a walk-in production greenhouse; AHN black"}

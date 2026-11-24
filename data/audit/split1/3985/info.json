@@ -1,0 +1,9 @@
+{
+ "oid": 3985,
+ "area_m2": 7008,
+ "n_superpixels": 58,
+ "gsd_m": 0.16,
+ "province": "Zuid-Holland",
+ "gemeente": "Nieuwkoop",
+ "earlier_votes": "One Venlo glasshouse, different uses: S ~40 % caravan/boat storage (junk_storage, clear glass); centre-W ~15 % green crop/vegetation rows; centre-E ~15 % clear glass over bare/dark floor, no crop; N ~30 % whitewashed bays, inside not visible. Same as 2025. | One covered glasshouse in different uses. S ~35 %: clear glass with caravans stored inside (glass_greenhouse, junk_storage). Centre ~25 %: clear glass with green rows (crop or green vegetation, W part greener). N ~40 %: whitened glass, inside not visible. Same as 2025; AHN speckled throughout. | one glasshouse, several uses: S ~40 % caravan/camper storage (rows of caravans visible); N ~30 % patchy whitewashed bays, inside not visible; middle W ~15 % green crop/vegetation rows; middle E ~15 % clear, brownish empty/soil; AHN speckled; same 2025"
+}

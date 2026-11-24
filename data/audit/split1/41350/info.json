@@ -1,0 +1,9 @@
+{
+ "oid": 41350,
+ "area_m2": 10935,
+ "n_superpixels": 119,
+ "gsd_m": 0.16,
+ "province": NaN,
+ "gemeente": NaN,
+ "earlier_votes": "Glasshouse complex, all glazed: NE ~25 % block used for storage (caravans/vehicles/goods visible under clear glass); centre+S ~55 % clear glass over sandy bare floor, no crop; W ~20 % darker older bays with frame shadows, interior indistinct; AHN no data; same in 2025 | One glasshouse complex in different states. E ~25 %: clear glass with caravans/campers stored inside (glass_greenhouse, junk_storage). Central and S ~55 %: whitewashed/screened glass, inside not visible (could also be storage). W/NW ~20 %: older dark section, clear glass, dark empty-looking interior, not_visible. All covered and same as 2025; AHN has no data. | 1.1 ha Venlo glasshouse complex in 4 blocks: E ~25 % clear glass with rows of stored caravans visible; N and S blocks whitewashed/brownish screens (inside not visible), W ~20 % darker clear glass, interior unclear; probably whole complex is caravan storage, but if other blocks are cultivated this should be split (clean=false); AHN no data"
+}

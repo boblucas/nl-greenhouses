@@ -1,0 +1,9 @@
+{
+ "oid": 42099,
+ "area_m2": 3405,
+ "n_superpixels": 36,
+ "gsd_m": 0.16,
+ "province": "Utrecht",
+ "gemeente": "Utrecht",
+ "earlier_votes": "N ~45 % bare greenhouse frame without glass over grass (frame shadows on grass, AHN only frame lines), same in 2025; S ~55 % covered glass greenhouse, whitewashed/dirty, AHN speckled | N ~40 %: glasshouse frame without glass (bars and their shadows over uniform green grass/weeds; AHN shows only frame lines) - bare frame, weeds. S ~60 %: covered glasshouse with whitewashed/dirty glass, inside not visible (AHN speckled). Same state in 2025. | N ~40 % bare Venlo glasshouse frame (no glass, grass/weeds underneath, AHN only frame lines; also bare in 2025) = glass_greenhouse covered=false; S ~60 % covered Venlo glasshouse with whitewashed/greyed glass (AHN speckled)"
+}

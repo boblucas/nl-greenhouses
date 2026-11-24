@@ -1,0 +1,9 @@
+{
+ "oid": 10877,
+ "area_m2": 37422,
+ "n_superpixels": 54,
+ "gsd_m": 0.288,
+ "province": "Gelderland",
+ "gemeente": "Buren",
+ "earlier_votes": "E/NE ~60 % (ragged N/E edge into gardens): fruit orchard rows on posts/wires with retracted rain covers (white rolled lines along rows), AHN flat-ish = rain_cover_netting. SW ~40 %: continuous multi-bay white foil arches (~8 m bays) covered in both years, AHN low speckle; either a deployed rain cover or a walk-in multi-span plastic greenhouse - not decidable here. | NE 65 % (ragged outline) fruit rows under frames with retracted rain covers (rain_cover_netting, AHN low); SW 35 % multi-span white foil roof, covered in 2025 and 2026 (plastic_greenhouse or permanent rain cover, AHN slightly higher) | SW ~35 % multi-bay foil rain cover over fruit (white, on posts; rain_cover_netting); NE ~65 % uncovered orchard/fruit rows with ragged outline into gardens (other: orchard field, possibly retracted cover frame); same in 2025"
+}

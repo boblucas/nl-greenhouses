@@ -1,0 +1,55 @@
+{"n": 0, "oid": 41240, "kind": "horticultural_greenhouse", "confidence": "high", "note": "large new Venlo glass greenhouse block (~250 m) in field, part of a big greenhouse complex; built 2025"}
+{"n": 1, "oid": 6097, "kind": "non_horticultural_glass", "confidence": "high", "note": "glass-roofed swimming pool hall next to water slides at holiday park; pool water visible through roof (2024)"}
+{"n": 2, "oid": 9403, "kind": "non_horticultural_glass", "confidence": "high", "note": "glass-roofed indoor pool hall at holiday park beside water slides and outdoor pool; pool visible under roof in 2024"}
+{"n": 3, "oid": 17083, "kind": "not_glass", "confidence": "medium", "note": "tall (>=8 m) hipped-roof building at industrial site, white roof 2018-22 then fully covered with solar panels; no glass visible"}
+{"n": 4, "oid": 19456, "kind": "non_horticultural_glass", "confidence": "high", "note": "glass roof covering courtyard of a new U-shaped residential/office building with solar panels; atrium, not growing"}
+{"n": 5, "oid": 13642, "kind": "non_horticultural_glass", "confidence": "high", "note": "glass-roofed pool hall at campsite/recreation park, built over a pool in 2024-25 beside play tower and outdoor pool"}
+{"n": 6, "oid": 10286, "kind": "not_glass", "confidence": "high", "note": "tall (>8 m, long shadow) gabled sheet-roof barn/storage hall in an orchard; opaque corrugated roof, no glass"}
+{"n": 7, "oid": 15692, "kind": "non_horticultural_glass", "confidence": "medium", "note": "greenhouse-type ridged roof hall inside a wastewater treatment plant among digesters/clarifiers; likely sludge-drying or covered basin, not growing"}
+{"n": 8, "oid": 16053, "kind": "non_horticultural_glass", "confidence": "high", "note": "glass atrium roof over a street/gallery between two rows of urban residential buildings"}
+{"n": 9, "oid": 16110, "kind": "non_horticultural_glass", "confidence": "high", "note": "swimming pool with retractable glass roof (pool visible when opened 2016/2018/2019/2024), sunbathing lawn around"}
+{"n": 10, "oid": 17006, "kind": "not_glass", "confidence": "high", "note": "tall flat bitumen-roof industrial/sports hall, solar panels from 2024; no glass in any photo"}
+{"n": 11, "oid": 17022, "kind": "non_horticultural_glass", "confidence": "low", "note": "isolated 3-span glass hall on lawn with paths, caravans/campsite adjacent, no cultivation context; likely recreation hall, could be small nursery"}
+{"n": 12, "oid": 17179, "kind": "unclear", "confidence": "low", "note": "Venlo-type glass roof strip on tall (>10 m) institutional building between green roofs; atrium or rooftop research greenhouse, cannot tell"}
+{"n": 13, "oid": 17235, "kind": "not_glass", "confidence": "high", "note": "outline is the solar-panel field on one slope of a gabled farm barn (livestock shed); no greenhouse"}
+{"n": 14, "oid": 17793, "kind": "not_glass", "confidence": "high", "note": "outline is the solar-panel-covered south slope of a tall gabled industrial shed; no glass"}
+{"n": 15, "oid": 18311, "kind": "not_glass", "confidence": "high", "note": "gabled sheet-roof farm barn, solar panels on roof from 2019; outline follows the solar field; no glass"}
+{"n": 16, "oid": 18728, "kind": "not_glass", "confidence": "high", "note": "tall dark gabled sheet-roof shed with skylights at a scrap/machinery yard; solar panels later; no glass"}
+{"n": 17, "oid": 20534, "kind": "non_horticultural_glass", "confidence": "high", "note": "glass enclosure over a swimming pool (blue pool visible every year) at holiday park among chalets"}
+{"n": 18, "oid": 20705, "kind": "non_horticultural_glass", "confidence": "high", "note": "retractable glass pool enclosure (blue pool visible 2017-2020) next to leisure building with sunbeds on lawn"}
+{"n": 19, "oid": 2096, "kind": "non_horticultural_glass", "confidence": "high", "note": "glass-roofed station building/bike shelter beside railway tracks, replacing old station and bike parking 2024-25"}
+{"n": 20, "oid": 21273, "kind": "non_horticultural_glass", "confidence": "high", "note": "swimming pool with retractable glass roof (pool visible open 2016-2019, 2024) at a hotel/leisure park"}
+{"n": 21, "oid": 22378, "kind": "not_glass", "confidence": "high", "note": "large gabled farm barn with sheet roof, solar panels from 2019; outline covers solar strip on one slope"}
+{"n": 22, "oid": 25602, "kind": "not_glass", "confidence": "high", "note": "tall steel-sheet industrial hall with skylight strips at a recycling/bulk yard (sand heaps, containers); no glass greenhouse"}
+{"n": 23, "oid": 26096, "kind": "non_horticultural_glass", "confidence": "high", "note": "glass atrium roof spine of a large urban building complex with pavilion wings and roof gardens; tall building"}
+{"n": 24, "oid": 26328, "kind": "non_horticultural_glass", "confidence": "high", "note": "glass atrium roof enclosed by a tall urban office/residential building block along a canal and road"}
+{"n": 25, "oid": 26329, "kind": "non_horticultural_glass", "confidence": "high", "note": "glass roof over inner courtyard of a tall apartment/office block with balconies; atrium/skylight"}
+{"n": 26, "oid": 26341, "kind": "not_glass", "confidence": "high", "note": "large gabled farm barn with sheet roof and skylights, solar panels on south slope from 2019; outline is the solar slope"}
+{"n": 27, "oid": 2782, "kind": "not_glass", "confidence": "medium", "note": "tall single-gable sheet-roof hall (shed/packing hall) among greenhouses; long shadow; AHN1 shows an older low greenhouse there"}
+{"n": 28, "oid": 2901, "kind": "non_horticultural_glass", "confidence": "low", "note": "multi-ridge glass hall attached to urban/school buildings on paved plaza; looks like glazed hall/atrium, could be a school greenhouse"}
+{"n": 29, "oid": 29325, "kind": "not_glass", "confidence": "high", "note": "flat white-roof industrial hall on business park, solar panels from 2019; no glass"}
+{"n": 30, "oid": 29480, "kind": "non_horticultural_glass", "confidence": "high", "note": "glass atrium/skylight roof between two tall (>10 m) flat-roof halls with solar panels; part of a large building"}
+{"n": 31, "oid": 29514, "kind": "not_glass", "confidence": "high", "note": "tall (>10 m) gabled harbour warehouse with sheet roof and skylight strips, at quay with trucks; outline is one roof slope"}
+{"n": 32, "oid": 30087, "kind": "not_glass", "confidence": "medium", "note": "tall apartment/care building, solid roofs with solar panels; only the connecting gallery has a glass roof"}
+{"n": 33, "oid": 30686, "kind": "non_horticultural_glass", "confidence": "high", "note": "sloping glass atrium roof of a large building with green (sedum) roofs, beside a car park; architectural glass"}
+{"n": 34, "oid": 31003, "kind": "not_glass", "confidence": "high", "note": "low-pitch gabled sheet-roof shed/hall with parking, fully covered by solar panels from 2022; no glass"}
+{"n": 35, "oid": 31404, "kind": "not_glass", "confidence": "high", "note": "gabled sheet-roof farm barn with skylights and some solar panels near farmhouse; no glass greenhouse"}
+{"n": 36, "oid": 33369, "kind": "horticultural_greenhouse", "confidence": "medium", "note": "small Venlo glass greenhouse with screens and seasonal whitewash (2019, 2025), headhouse attached; looks like a growing nursery"}
+{"n": 37, "oid": 33919, "kind": "not_glass", "confidence": "high", "note": "outline is a long pipe rack/pipeline corridor in a refinery/oil tank terminal; no building"}
+{"n": 38, "oid": 3501, "kind": "non_horticultural_glass", "confidence": "high", "note": "glass atrium roof in the middle of a tall office building roof with HVAC units and green roof"}
+{"n": 39, "oid": 35269, "kind": "horticultural_greenhouse", "confidence": "high", "note": "glass greenhouse complex in greenhouse district with water basin; whitewashed glass, north part rebuilt 2018-19; clearly horticultural"}
+{"n": 40, "oid": 35505, "kind": "not_glass", "confidence": "high", "note": "rainwater basin with white floating cover from 2023; flat (no height) in AHN6; not a greenhouse"}
+{"n": 41, "oid": 35769, "kind": "not_glass", "confidence": "high", "note": "tall (>10 m) flat-roof distribution warehouse covered in solar panels; old greenhouses (AHN1/2) replaced before 2014"}
+{"n": 42, "oid": 36144, "kind": "not_glass", "confidence": "medium", "note": "strip of a huge tall (>10 m) sawtooth-roof logistics/auction hall with truck docks; smooth white roof since 2020, not a greenhouse"}
+{"n": 43, "oid": 38170, "kind": "non_horticultural_glass", "confidence": "high", "note": "glass roof/atrium strip between two tall flat-roof blocks of a large urban building (school/office)"}
+{"n": 44, "oid": 38292, "kind": "not_glass", "confidence": "high", "note": "section of a tall (>10 m) industrial hall with sheet roof and skylight strips; part of larger factory roof"}
+{"n": 45, "oid": 38335, "kind": "non_horticultural_glass", "confidence": "high", "note": "glass atrium roof centred on top of a tall square office building; architectural glass"}
+{"n": 46, "oid": 40515, "kind": "not_glass", "confidence": "high", "note": "ground-mounted solar panel array on former campsite field (2024); no height block in AHN6"}
+{"n": 47, "oid": 40744, "kind": "unclear", "confidence": "low", "note": "greenhouse stripped to bare frame in 2025; outlined strip has ridge-striped cover (remaining glass or solar rows), cannot tell; not in use as before"}
+{"n": 48, "oid": 40807, "kind": "not_glass", "confidence": "high", "note": "floating solar park on a sand-extraction lake, panels from 2020; AHN flat water"}
+{"n": 49, "oid": 42133, "kind": "horticultural_greenhouse", "confidence": "high", "note": "large whitewashed Venlo glass greenhouse (~5 ha) in farmland, present since AHN1; SW appendix is a small water basin/older glass"}
+{"n": 50, "oid": 42258, "kind": "non_horticultural_glass", "confidence": "high", "note": "curved glass roof over an elevated railway/metro station platform crossing an urban road; tall (>10 m)"}
+{"n": 51, "oid": 43563, "kind": "unclear", "confidence": "low", "note": "low (~3 m) gridded frame structure with trees growing through the roof; either derelict glass greenhouse or net/frame cover, not clearly glass"}
+{"n": 52, "oid": 5634, "kind": "non_horticultural_glass", "confidence": "high", "note": "glass roof over elevated railway station platforms/tracks in an urban area; tall (>10 m)"}
+{"n": 53, "oid": 8930, "kind": "non_horticultural_glass", "confidence": "high", "note": "large glass atrium roof inside a tall square office/public building ring with solar panels and skylights"}
+{"n": 54, "oid": 9369, "kind": "not_glass", "confidence": "high", "note": "rainwater basin next to greenhouses, white floating cover from 2021; flat in AHN6, no structure"}

@@ -1,0 +1,100 @@
+{"item": 100, "decision": "not", "share": 0.0, "note": "solar park (PV panel rows in field)"}
+{"item": 101, "decision": "ambiguous", "share": 0.0, "note": "photo is blank white (no imagery), AHN empty; cannot judge"}
+{"item": 102, "decision": "greenhouse", "share": 0.95, "note": "long multi-span foil/plastic greenhouse, walk-in height visible in AHN; provisional foil call"}
+{"item": 103, "decision": "greenhouse", "share": 0.95, "note": "glass greenhouse block, outline fits well"}
+{"item": 104, "decision": "greenhouse", "share": 0.95, "note": "glass greenhouse, speckled AHN; outline misses a strip of the same greenhouse at lower left but inside is all glass"}
+{"item": 105, "decision": "not", "share": 0.0, "note": "demolished site / bare rubble ground, no structure"}
+{"item": 106, "decision": "not", "share": 0.0, "note": "water surface with foam/waves"}
+{"item": 107, "decision": "greenhouse", "share": 0.9, "note": "smooth white multi-span section (4 bays) next to glass greenhouse, not in AHN (recent); treated as foil/whitewashed per smooth-white rule, could be tent hall"}
+{"item": 108, "decision": "greenhouse", "share": 0.97, "note": "glass greenhouse, speckled AHN, outline fits"}
+{"item": 109, "decision": "greenhouse", "share": 0.95, "note": "large glass greenhouse (whitewashed sections), outline follows it"}
+{"item": 110, "decision": "not", "share": 0.0, "note": "sliver on covered water basin (dark floating cover, AHN 0) plus ditch edge"}
+{"item": 111, "decision": "not", "share": 0.0, "note": "grass/weedy field, no structure"}
+{"item": 112, "decision": "greenhouse", "share": 0.97, "note": "glass greenhouse, new (not in AHN), outline fits"}
+{"item": 113, "decision": "not", "share": 0.0, "note": "ground-mounted PV panel row (solar park)"}
+{"item": 114, "decision": "greenhouse", "share": 0.95, "note": "glass greenhouse at crop edge, outline stops at water basin"}
+{"item": 115, "decision": "greenhouse", "share": 0.95, "note": "older glass greenhouse, some dirty/damaged panes but glazed"}
+{"item": 116, "decision": "greenhouse", "share": 0.95, "note": "glass greenhouse, outline excludes shed at left end"}
+{"item": 117, "decision": "greenhouse", "share": 0.95, "note": "glass greenhouse, new (not in AHN)"}
+{"item": 118, "decision": "greenhouse", "share": 0.9, "note": "two walk-in foil tunnels in garden plot; provisional foil-tunnel call"}
+{"item": 119, "decision": "greenhouse", "share": 0.95, "note": "long walk-in foil tunnel (outline covers middle part); provisional foil-tunnel call"}
+{"item": 120, "decision": "greenhouse", "share": 0.85, "note": "glass greenhouse strip; outline adds a thin tail into garden at top end and a white shed-roof strip at lower left"}
+{"item": 121, "decision": "partial", "share": 0.6, "note": "old glass greenhouse; upper part glazed, lower-left lobe overgrown/broken frame with vegetation"}
+{"item": 122, "decision": "greenhouse", "share": 0.95, "note": "smooth white foil multi-span block in row of foil greenhouses; provisional foil call"}
+{"item": 123, "decision": "greenhouse", "share": 0.97, "note": "large glass greenhouse complex, outline fits"}
+{"item": 124, "decision": "not", "share": 0.05, "note": "flat dark container-nursery beds / ground cloth or low shade net, no walls or shadow, AHN 0; not a walk-in greenhouse"}
+{"item": 125, "decision": "greenhouse", "share": 0.95, "note": "row of walk-in foil tunnel sections with height in AHN; provisional foil-tunnel call"}
+{"item": 126, "decision": "not", "share": 0.0, "note": "white plastic covers on asparagus ridges (field foil ridges)"}
+{"item": 127, "decision": "not", "share": 0.0, "note": "open water"}
+{"item": 128, "decision": "not", "share": 0.0, "note": "grass field, likely demolished greenhouse site (only edges in AHN)"}
+{"item": 129, "decision": "not", "share": 0.0, "note": "thin strip at edge of photo coverage showing grass; AHN greenhouse there appears gone"}
+{"item": 130, "decision": "greenhouse", "share": 0.97, "note": "glass greenhouse, outline covers lower block"}
+{"item": 131, "decision": "greenhouse", "share": 0.97, "note": "glass greenhouse, outline fits"}
+{"item": 132, "decision": "greenhouse", "share": 0.95, "note": "large white (whitewashed/foil) multi-span greenhouse; outline is a triangle part of it"}
+{"item": 133, "decision": "not", "share": 0.0, "note": "low tunnels / rain covers over field rows"}
+{"item": 134, "decision": "greenhouse", "share": 0.95, "note": "smooth white multi-span greenhouse between nursery plots, height in AHN; smooth-white rule"}
+{"item": 135, "decision": "greenhouse", "share": 0.85, "note": "Venlo-type glazed roof on jetty in marina; looks like old glass greenhouse but could be a boat shelter; AHN empty"}
+{"item": 136, "decision": "greenhouse", "share": 0.9, "note": "single long ribbed foil tunnel ~5 m wide with shadow, walk-in; provisional foil-tunnel call"}
+{"item": 137, "decision": "greenhouse", "share": 0.97, "note": "glass greenhouse, outline fits"}
+{"item": 138, "decision": "greenhouse", "share": 0.9, "note": "~200 m2 glass greenhouse next to house, too large for a hobby greenhouse"}
+{"item": 139, "decision": "not", "share": 0.0, "note": "flat opaque roof of a building"}
+{"item": 140, "decision": "greenhouse", "share": 0.97, "note": "glass greenhouse with whitewashed sections, outline fits"}
+{"item": 141, "decision": "not", "share": 0.0, "note": "flat white fleece/foil cover lying on field, AHN 0, no structure"}
+{"item": 142, "decision": "greenhouse", "share": 0.97, "note": "glass greenhouse, new (not in AHN)"}
+{"item": 143, "decision": "greenhouse", "share": 0.95, "note": "multi-span arched foil greenhouse with height in AHN; provisional foil call"}
+{"item": 144, "decision": "greenhouse", "share": 0.9, "note": "new white multi-span greenhouse (foil or whitewashed glass, regular span gutters), not in AHN; smooth-white rule"}
+{"item": 145, "decision": "not", "share": 0.0, "note": "weedy grass strip beside ditch, no structure"}
+{"item": 146, "decision": "greenhouse", "share": 0.9, "note": "glass greenhouse section attached to hall; outline edge touches hall roof slightly"}
+{"item": 147, "decision": "ambiguous", "share": 0.5, "note": "new building (AHN empty) with white ridge strips and grid-like grey roof with dark patches plus dark flat annex; could be glass greenhouse or industrial hall, cannot tell at this resolution"}
+{"item": 148, "decision": "greenhouse", "share": 0.95, "note": "small standalone glass greenhouse in field, speckled AHN"}
+{"item": 149, "decision": "ambiguous", "share": 0.0, "note": "photo is blank white (no imagery), AHN empty; cannot judge"}
+{"item": 150, "decision": "greenhouse", "share": 0.97, "note": "glass greenhouse, new (not in AHN), outline fits"}
+{"item": 151, "decision": "greenhouse", "share": 0.97, "note": "glass greenhouse block, outline fits"}
+{"item": 152, "decision": "greenhouse", "share": 0.95, "note": "two adjacent glass greenhouses (left one newer, not in AHN)"}
+{"item": 153, "decision": "greenhouse", "share": 0.95, "note": "white multi-span greenhouse (whitewashed/foil), speckled AHN"}
+{"item": 154, "decision": "greenhouse", "share": 0.95, "note": "white multi-span foil/whitewashed greenhouse, new (not in AHN); smooth-white rule"}
+{"item": 155, "decision": "not", "share": 0.0, "note": "bare arable field strip at edge of photo coverage"}
+{"item": 156, "decision": "not", "share": 0.05, "note": "white storage tent/box in industrial yard with trucks, not in AHN"}
+{"item": 157, "decision": "greenhouse", "share": 0.95, "note": "glass greenhouse plus attached arched foil section at bottom"}
+{"item": 158, "decision": "greenhouse", "share": 0.85, "note": "two small walk-in foil tunnels in garden plot (~60 m2 each); provisional foil-tunnel call, borderline hobby"}
+{"item": 159, "decision": "greenhouse", "share": 0.9, "note": "walk-in foil tunnel ~110 m2 on smallholding; provisional foil-tunnel call"}
+{"item": 160, "decision": "not", "share": 0.0, "note": "PV panels on flat roof of building"}
+{"item": 161, "decision": "not", "share": 0.0, "note": "opaque sheet roof of hall/barn"}
+{"item": 162, "decision": "greenhouse", "share": 0.9, "note": "old dirty/brownish glass greenhouse, speckled AHN"}
+{"item": 163, "decision": "greenhouse", "share": 0.9, "note": "Venlo glass greenhouse (sunlit/shaded bays), outline fits roughly"}
+{"item": 164, "decision": "greenhouse", "share": 0.85, "note": "old glass greenhouse; lower-right corner looks broken/derelict with missing panes"}
+{"item": 165, "decision": "not", "share": 0.0, "note": "low foil covers over field rows"}
+{"item": 166, "decision": "not", "share": 0.1, "note": "white fleece/low cover over a container bed among nursery beds, no height in AHN, no walls"}
+{"item": 167, "decision": "greenhouse", "share": 0.95, "note": "old glass greenhouse, speckled AHN"}
+{"item": 168, "decision": "greenhouse", "share": 0.85, "note": "glass greenhouse with stored objects visible through glass (possibly used as storage); AHN mostly empty, glazing sheen present"}
+{"item": 169, "decision": "greenhouse", "share": 0.95, "note": "glass greenhouse at crop edge, outline fits"}
+{"item": 170, "decision": "greenhouse", "share": 0.95, "note": "glass greenhouse section at crop edge"}
+{"item": 171, "decision": "greenhouse", "share": 0.95, "note": "multi-span greenhouse block in row (foil/whitewashed glass), speckled AHN"}
+{"item": 172, "decision": "greenhouse", "share": 0.95, "note": "glass greenhouse, speckled AHN"}
+{"item": 173, "decision": "greenhouse", "share": 0.97, "note": "glass greenhouse, outline fits"}
+{"item": 174, "decision": "not", "share": 0.0, "note": "skylight strip on industrial hall roof"}
+{"item": 175, "decision": "not", "share": 0.0, "note": "white tent/storage hall on industrial/construction yard, not in AHN"}
+{"item": 176, "decision": "partial", "share": 0.25, "note": "small glass greenhouse remains at top end; rest of outline is demolished greenhouse site with rubble (still greenhouse in AHN)"}
+{"item": 177, "decision": "not", "share": 0.0, "note": "crop field strip at edge of photo coverage"}
+{"item": 178, "decision": "greenhouse", "share": 0.95, "note": "walk-in foil tunnel among tunnels on smallholding; provisional foil-tunnel call"}
+{"item": 179, "decision": "greenhouse", "share": 0.9, "note": "walk-in foil tunnel ~110 m2 in garden plot; provisional foil-tunnel call"}
+{"item": 180, "decision": "greenhouse", "share": 0.95, "note": "4-span arched foil/glazed greenhouse with height in AHN; provisional foil call"}
+{"item": 181, "decision": "not", "share": 0.1, "note": "arched green-tinted storage tunnel hall on paved yard among sheds (tent/storage hall, no crops)"}
+{"item": 182, "decision": "not", "share": 0.0, "note": "flat white foil/fleece cover on field, AHN 0"}
+{"item": 183, "decision": "not", "share": 0.0, "note": "edge of large circular storage tank roof and construction scaffolding"}
+{"item": 184, "decision": "greenhouse", "share": 0.97, "note": "large white glass greenhouse, new (not in AHN)"}
+{"item": 185, "decision": "greenhouse", "share": 0.97, "note": "large glass greenhouse, outline fits"}
+{"item": 186, "decision": "ambiguous", "share": 0.4, "note": "old nursery with rows of narrow glass houses / frames, partly derelict with vegetation visible inside; AHN shows little height; cannot tell glazed vs bare frame or low cold frames"}
+{"item": 187, "decision": "not", "share": 0.1, "note": "grid of white frame lines with green crop visible, AHN shows only frame lines (no glass speckle): bare greenhouse frame or net structure"}
+{"item": 188, "decision": "greenhouse", "share": 0.97, "note": "glass greenhouse corner, speckled AHN"}
+{"item": 189, "decision": "greenhouse", "share": 0.95, "note": "glass greenhouse, outline fits"}
+{"item": 190, "decision": "not", "share": 0.0, "note": "rusty corrugated sheet roof of a barn/hall"}
+{"item": 191, "decision": "greenhouse", "share": 0.95, "note": "glass greenhouse section, speckled AHN"}
+{"item": 192, "decision": "not", "share": 0.0, "note": "arched opaque sheet roof of farm hall next to barn and silage bales"}
+{"item": 193, "decision": "greenhouse", "share": 0.95, "note": "glass greenhouse with patchy whitewash, speckled AHN"}
+{"item": 194, "decision": "not", "share": 0.0, "note": "bare/weedy field"}
+{"item": 195, "decision": "not", "share": 0.0, "note": "thin strip on bare field at edge of photo coverage"}
+{"item": 196, "decision": "greenhouse", "share": 0.95, "note": "small Venlo glass greenhouse attached to a hall, not in AHN"}
+{"item": 197, "decision": "greenhouse", "share": 0.95, "note": "glass greenhouse, speckled AHN"}
+{"item": 198, "decision": "greenhouse", "share": 0.95, "note": "multi-span glass greenhouse next to farm, speckled AHN"}
+{"item": 199, "decision": "ambiguous", "share": 0.5, "note": "dark green ribbed walk-in tunnel on farmyard between barns; cannot tell translucent foil greenhouse from opaque storage tunnel"}

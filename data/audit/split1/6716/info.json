@@ -1,0 +1,9 @@
+{
+ "oid": 6716,
+ "area_m2": 1867,
+ "n_superpixels": 25,
+ "gsd_m": 0.16,
+ "province": "Noord-Holland",
+ "gemeente": "Hollands Kroon",
+ "earlier_votes": "NW ~25%: strip of PV-covered hall roof (other); SE ~75%: glasshouse, clear glass, inside cluttered with assorted stored items (blue objects, pots/equipment) - possibly storage or mixed nursery | SE ~75 %: small Venlo glasshouse, clear glass with whitewashed strips, inside cluttered with stored goods / junk, no crop (glass_greenhouse, junk_storage). NW ~25 %: PV-covered roof of an adjacent farm hall (other). Same as 2025. | SE ~70 % glasshouse, sunlit slopes white, shaded slopes clear with stored objects/clutter visible (glass_greenhouse, inside junk_storage or not_visible); NW ~30 % lobe over PV-covered roof of an adjacent hall (other)"
+}

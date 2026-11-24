@@ -1,0 +1,9 @@
+{
+ "oid": 24457,
+ "area_m2": 4772,
+ "n_superpixels": 52,
+ "gsd_m": 0.16,
+ "province": "Limburg",
+ "gemeente": "Peel en Maas",
+ "earlier_votes": "glasshouse; W ~55 % dark panes under glazing bars (dark screen closed), NE ~45 % grid of bars over bare soil, read as clear glass after whitewash removal (whitewashed in 2025) but could be a stripped frame (then clean=false); AHN speckled throughout | W/SW ~60 %: greenhouse roof now fully covered with PV modules (other; white-striped glass roof in 2025); NE ~40 %: glasshouse stripped to bare frame with soil visible (glass_greenhouse, covered false, changed removed; still partly glazed in 2025) | W/S ~65% Venlo glasshouse with uniformly dark blue-grey roof and pane grid (blackout screens under glass, or possibly PV modules; whitewashed white in 2025); NE ~35% same complex with clear glass (or bare frame) over bare brown soil, no crop; AHN speckled throughout"
+}

@@ -1,0 +1,9 @@
+{
+ "oid": 3482,
+ "area_m2": 2980,
+ "n_superpixels": 32,
+ "gsd_m": 0.16,
+ "province": "Noord-Holland",
+ "gemeente": "Haarlemmermeer",
+ "earlier_votes": "NE ~80 % glazed glasshouse (clear/partly whitewashed, inside brown soil / dead vegetation, looks disused), SW/W ~20 % strip of bare frame without glass over weeds (continuation of stripped part outside outline). Same as 2025. | Mixed: NE ~85 % glazed old Venlo glasshouse (patchy whitewash, some objects inside, no clear holes); SW lobes ~15 % bare greenhouse frame overgrown with shrubs/weeds (part of a derelict skeleton extending S outside outline). Same in 2025. | NE ~85 % old glasshouse with patchy whitewash, clear bays show mixed vegetation/objects (glass, covered); SW ~15 % lobe over adjacent bare glasshouse frame / overgrown ground with shrubs (glass frame, covered=false, weeds)"
+}

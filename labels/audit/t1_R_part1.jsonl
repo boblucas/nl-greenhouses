@@ -1,0 +1,122 @@
+{"item": 1, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars visible, AHN speckled"}
+{"item": 8, "decision": "not", "share": 0.0, "rule": 2, "note": "low tunnel rows ~2 m spacing, foil off in 2026, AHN flat black"}
+{"item": 15, "decision": "not", "share": 0.0, "rule": 5, "note": "ground-mounted PV park"}
+{"item": 22, "decision": "not", "share": 0.0, "rule": 2, "note": "white fleece/foil lying on field crop, no shadow, absent in 2025, AHN flat"}
+{"item": 29, "decision": "not", "share": 0.0, "rule": 1, "note": "hall on industrial yard, opaque greenish sheet roof with ridge strips, no translucency or glazing bars"}
+{"item": 36, "decision": "not", "share": 0.0, "rule": 5, "note": "ground-mounted PV park"}
+{"item": 43, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars, AHN speckled"}
+{"item": 50, "decision": "greenhouse", "share": 1.0, "rule": 8, "note": "Venlo-type glass roof with glazing bars in 2026 (whitewashed); 2025 dark, likely screens; AHN uninformative (black)"}
+{"item": 57, "decision": "greenhouse", "share": 1.0, "rule": 1, "note": "white glass greenhouse, structure/vents visible through roof, AHN striped/speckled"}
+{"item": 64, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse complex, glazing bars, AHN speckled (west part newer than AHN)"}
+{"item": 71, "decision": "greenhouse", "share": 1.0, "rule": 3, "note": "older glass greenhouse, roof still mostly glazed, AHN speckled"}
+{"item": 78, "decision": "not", "share": 0.0, "rule": 2, "note": "fleece/foil crop cover lying on field, no shadow, AHN flat"}
+{"item": 85, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing and interior visible, AHN speckled"}
+{"item": 92, "decision": "not", "share": 0.0, "rule": 2, "note": "low foil tunnels in field rows, span ~2 m, AHN flat"}
+{"item": 99, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "multispan foil/plastic greenhouse with arch ribs, AHN speckled"}
+{"item": 106, "decision": "not", "share": 0.0, "rule": 5, "note": "PV park rows (possibly floating), AHN flat"}
+{"item": 113, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars, AHN speckled"}
+{"item": 120, "decision": "greenhouse", "share": 1.0, "rule": 1, "note": "whitewashed Venlo glass greenhouse with ridge vent windows, part of large complex; AHN flat (newer than AHN)"}
+{"item": 127, "decision": "greenhouse", "share": 1.0, "rule": 2, "note": "multispan walk-in foil greenhouse, spans >4 m, clear shadow; newer than AHN"}
+{"item": 134, "decision": "greenhouse", "share": 1.0, "rule": 1, "note": "whitewashed glass greenhouse, panes and interior visible; newer than AHN"}
+{"item": 141, "decision": "not", "share": 0.0, "rule": 2, "note": "low foil tunnels in field rows, span ~2 m, AHN flat"}
+{"item": 148, "decision": "not", "share": 0.0, "rule": 1, "note": "flat roof of commercial building with rooftop units / PV, urban parking"}
+{"item": 155, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars, AHN speckled"}
+{"item": 162, "decision": "not", "share": 0.0, "rule": 9, "note": "storage tank with aluminium geodesic dome roof"}
+{"item": 169, "decision": "partial", "share": 0.6, "rule": 4, "note": "two walk-in foil tunnels (~8 m span); southern ~40% is uncovered frame over ground cloth"}
+{"item": 176, "decision": "greenhouse", "share": 0.95, "rule": 0, "note": "glass greenhouse sections (west blue-green glazing, NE clear glass over soil), AHN speckled/grid"}
+{"item": 183, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars, AHN speckled"}
+{"item": 190, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "large glass greenhouse, glazing and vents, AHN speckled"}
+{"item": 197, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, crop visible through glazing, AHN speckled"}
+{"item": 204, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars and gutters, AHN speckled"}
+{"item": 211, "decision": "greenhouse", "share": 1.0, "rule": 1, "note": "whitewashed glass greenhouse, truss structure visible through roof; newer than AHN"}
+{"item": 218, "decision": "greenhouse", "share": 1.0, "rule": 7, "note": "glass-roofed hall (garden centre/recreation site), panes visible, AHN speckled"}
+{"item": 225, "decision": "greenhouse", "share": 1.0, "rule": 2, "note": "two walk-in foil tunnels, span ~7 m each, AHN speckled"}
+{"item": 232, "decision": "not", "share": 0.0, "rule": 5, "note": "ground-mounted PV park"}
+{"item": 239, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars, AHN speckled where covered"}
+{"item": 246, "decision": "not", "share": 0.0, "rule": 9, "note": "arable field with tramlines, nothing built, AHN flat"}
+{"item": 253, "decision": "not", "share": 0.0, "rule": 5, "note": "farm hall roof fully covered with PV"}
+{"item": 260, "decision": "greenhouse", "share": 1.0, "rule": 1, "note": "glass greenhouse, whitewashed/screened in 2026 with open roof vents, crop visible in 2025, AHN speckled"}
+{"item": 267, "decision": "not", "share": 0.0, "rule": 9, "note": "storage tank with metal radial roof"}
+{"item": 274, "decision": "greenhouse", "share": 1.0, "rule": 1, "note": "white wide-span ribbed roof (polycarbonate/diffuse), no bars visible but AHN speckled like adjacent greenhouse; moderate confidence"}
+{"item": 281, "decision": "not", "share": 0.0, "rule": 2, "note": "field with plastic-mulch/low cover rows ~2 m spacing, edge strip outline, AHN flat"}
+{"item": 288, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse with glazing bars, partly screened, AHN sparse speckle"}
+{"item": 295, "decision": "greenhouse", "share": 1.0, "rule": 1, "note": "whitewashed Venlo glass greenhouse with roof vents, clear glass section NE, AHN speckled"}
+{"item": 302, "decision": "greenhouse", "share": 1.0, "rule": 3, "note": "older greenhouse, roof covered/glazed in 2026 (re-covered vs worn 2025), AHN frame speckle"}
+{"item": 309, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "intact glass greenhouse, now used for boat/caravan storage (no crop); AHN speckled"}
+{"item": 316, "decision": "not", "share": 0.0, "rule": 2, "note": "fleece/foil crop cover lying on field, AHN flat"}
+{"item": 323, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars, AHN speckled"}
+{"item": 330, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse edge incl. glazed corridor section, crop visible through glass"}
+{"item": 337, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars, AHN speckled"}
+{"item": 344, "decision": "not", "share": 0.0, "rule": 9, "note": "arable field (ridged soil), AHN flat"}
+{"item": 351, "decision": "greenhouse", "share": 1.0, "rule": 8, "note": "glass greenhouse with dark screens/dirty glass, glazing bars visible, AHN speckled"}
+{"item": 358, "decision": "not", "share": 0.0, "rule": 2, "note": "foil/fleece crop cover on field strip, no shadow, AHN flat"}
+{"item": 365, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing visible, AHN speckled"}
+{"item": 372, "decision": "not", "share": 0.0, "rule": 1, "note": "former greenhouse replaced by modular portacabin buildings with sheet roofs around a courtyard (2026)"}
+{"item": 379, "decision": "not", "share": 0.0, "rule": 1, "note": "multi-gable hall with ribbed sheet roof, no translucency or glazing bars; AHN black (uninformative); moderate confidence"}
+{"item": 386, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse complex, glazing bars, AHN speckled (NW part newer)"}
+{"item": 393, "decision": "greenhouse", "share": 1.0, "rule": 3, "note": "older glass greenhouse, glazing mostly present (reflecting panes), plants visible inside, AHN speckled"}
+{"item": 400, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse (west clear, east whitened section newer than AHN), AHN speckled"}
+{"item": 407, "decision": "greenhouse", "share": 1.0, "rule": 2, "note": "walk-in foil tunnel greenhouses (~7-8 m spans) with arch ribs at nursery; newer than AHN"}
+{"item": 414, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse with glazing bars, interior visible; AHN flat (newer)"}
+{"item": 421, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars, interior visible, AHN speckled"}
+{"item": 428, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouses, glazing bars, AHN speckled"}
+{"item": 435, "decision": "greenhouse", "share": 1.0, "rule": 3, "note": "glass greenhouse (empty, soil visible through panes), glazing appears intact, AHN speckled"}
+{"item": 442, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars visible; newer than AHN"}
+{"item": 449, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars, AHN speckled/frame"}
+{"item": 456, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "large glass greenhouse, glazing bars and crop visible; AHN empty for whole tile"}
+{"item": 463, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars, AHN speckled"}
+{"item": 470, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars, AHN speckled"}
+{"item": 477, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars, AHN speckled"}
+{"item": 484, "decision": "greenhouse", "share": 1.0, "rule": 2, "note": "row of walk-in foil tunnels, span ~9 m, AHN speckled where present"}
+{"item": 491, "decision": "greenhouse", "share": 1.0, "rule": 1, "note": "glass greenhouse, part whitewashed, glazing and trusses visible, AHN sparse speckle"}
+{"item": 498, "decision": "not", "share": 0.0, "rule": 2, "note": "field with dark plastic mulch/low cover rows ~2 m spacing, AHN flat"}
+{"item": 505, "decision": "ambiguous", "share": 0.0, "rule": 10, "note": "blank: outline lies in white no-data area at edge of photo coverage (both years)"}
+{"item": 512, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "large glass greenhouse complex, glazing and crop visible, AHN speckled"}
+{"item": 519, "decision": "greenhouse", "share": 1.0, "rule": 3, "note": "old dirty glasshouse among trees, most panes still present (some missing SW), AHN speckled; moderate confidence"}
+{"item": 526, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, crop visible through glazing, AHN speckled"}
+{"item": 533, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars and interior visible, AHN speckled"}
+{"item": 540, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars, AHN speckled"}
+{"item": 547, "decision": "not", "share": 0.0, "rule": 2, "note": "low foil tunnels/rain covers, span ~1.9 m in rows, AHN low/dark"}
+{"item": 554, "decision": "greenhouse", "share": 1.0, "rule": 1, "note": "whitewashed Venlo glass greenhouse with vents (clear glass in 2025), AHN speckled"}
+{"item": 561, "decision": "greenhouse", "share": 1.0, "rule": 1, "note": "whitewashed Venlo glass greenhouse with open roof vents, southern dark section screened, AHN speckled"}
+{"item": 568, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars and crop visible, AHN speckled"}
+{"item": 575, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars, AHN speckled"}
+{"item": 582, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "intact glass greenhouse used for car storage (no crop); AHN sparse"}
+{"item": 589, "decision": "not", "share": 0.0, "rule": 9, "note": "arable field with tramlines, AHN flat"}
+{"item": 596, "decision": "greenhouse", "share": 1.0, "rule": 1, "note": "whitewashed glass greenhouse, glazing bars/gutters visible, AHN sparse speckle"}
+{"item": 603, "decision": "greenhouse", "share": 1.0, "rule": 1, "note": "white diffuse roof in greenhouse complex next to water silos, faint internal structure visible through roof; AHN flat (likely newer); moderate confidence"}
+{"item": 610, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars, AHN speckled"}
+{"item": 617, "decision": "greenhouse", "share": 1.0, "rule": 3, "note": "older glass greenhouses, panes largely intact, AHN speckled"}
+{"item": 624, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouses (west clear with crop visible, east whitewashed), AHN speckled on west"}
+{"item": 631, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, whitewashed, glazing bars visible, AHN speckled"}
+{"item": 638, "decision": "greenhouse", "share": 0.95, "rule": 0, "note": "glass greenhouse, glazing bars visible; AHN flat (newer); hole excludes small shed"}
+{"item": 645, "decision": "not", "share": 0.0, "rule": 1, "note": "sawtooth/gable hall with sheet-metal roof and skylight strips, trucks/loading docks, AHN solid/black"}
+{"item": 652, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse (part whitewashed/screened), glazing bars, AHN speckled"}
+{"item": 659, "decision": "greenhouse", "share": 1.0, "rule": 2, "note": "multispan foil greenhouse, spans ~5 m with arch ribs, AHN speckled"}
+{"item": 666, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse next to farm hall, glazing bars, interior visible; AHN mostly newer"}
+{"item": 673, "decision": "greenhouse", "share": 1.0, "rule": 1, "note": "multispan white foil greenhouse with arch ribs at nursery, AHN speckled"}
+{"item": 680, "decision": "not", "share": 0.0, "rule": 9, "note": "open water with sun glints"}
+{"item": 687, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars, AHN speckled"}
+{"item": 694, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse compartments (research/nursery type), glazing visible, partly screened"}
+{"item": 701, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse next to hall, glazing bars visible; AHN flat (newer)"}
+{"item": 708, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse beside PV-roofed halls (halls excluded), glazing bars, AHN speckled"}
+{"item": 715, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "large glass greenhouse, crop visible through glazing, AHN speckled"}
+{"item": 722, "decision": "not", "share": 0.0, "rule": 2, "note": "fleece crop cover lying on field, AHN flat, moves between years"}
+{"item": 729, "decision": "greenhouse", "share": 1.0, "rule": 2, "note": "multispan walk-in foil greenhouse, spans ~8 m, AHN speckled, part of nursery with container field"}
+{"item": 736, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "large glass greenhouse, glazing bars, AHN speckled"}
+{"item": 743, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "large glass greenhouse, glazing bars, AHN speckled"}
+{"item": 750, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse (east part whitewashed), glazing bars, AHN sparse frame returns"}
+{"item": 757, "decision": "not", "share": 0.0, "rule": 2, "note": "fleece/foil crop cover lying on field strip, AHN flat"}
+{"item": 764, "decision": "greenhouse", "share": 1.0, "rule": 1, "note": "whitewashed Venlo-type roof with regular vent windows at greenhouse spacing, AHN uninformative; moderate confidence"}
+{"item": 771, "decision": "partial", "share": 0.45, "rule": 1, "note": "southern strip is edge of glass greenhouse; northern white ribbed-roof section has no visible translucency and AHN black (newer), likely hall/processing building; low-moderate confidence"}
+{"item": 778, "decision": "greenhouse", "share": 1.0, "rule": 1, "note": "whitewashed Venlo glass greenhouse with pane grid and open vents, in greenhouse area; AHN flat (newer)"}
+{"item": 785, "decision": "greenhouse", "share": 1.0, "rule": 2, "note": "multispan walk-in foil/glass greenhouse at nursery, spans ~6 m, translucent with frame visible, AHN speckled"}
+{"item": 792, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "large glass greenhouse, glazing and vents, AHN speckled"}
+{"item": 799, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars, AHN speckled"}
+{"item": 806, "decision": "greenhouse", "share": 1.0, "rule": 3, "note": "older glass greenhouse, panes mostly intact (few gaps), AHN speckled"}
+{"item": 813, "decision": "not", "share": 0.0, "rule": 9, "note": "large storage tank/silo with radial metal roof"}
+{"item": 820, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouses at nursery, glazing bars, AHN speckled"}
+{"item": 827, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars, AHN speckled"}
+{"item": 834, "decision": "not", "share": 0.0, "rule": 5, "note": "ground-mounted PV park"}
+{"item": 841, "decision": "greenhouse", "share": 1.0, "rule": 1, "note": "glass greenhouse partly whitewashed/screened, glazing bars visible, AHN speckled; PV hall outside outline"}
+{"item": 848, "decision": "greenhouse", "share": 1.0, "rule": 0, "note": "glass greenhouse, glazing bars, AHN speckled"}

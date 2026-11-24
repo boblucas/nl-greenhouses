@@ -1,0 +1,9 @@
+{
+ "oid": 38300,
+ "area_m2": 3362,
+ "n_superpixels": 30,
+ "gsd_m": 0.16,
+ "province": "Zuid-Holland",
+ "gemeente": "Rotterdam",
+ "earlier_votes": "Modern glasshouse (newer than AHN, built by 2025): W/central ~60 % glass roof with white screens/whitewash; E ~30 % and a N edge strip ~10 % roof fully covered by PV modules (other per PV rule); small W lobe touches white hall roof | New building (not in AHN, under construction in 2025) with a glass greenhouse-type roof: SW/middle ~45 % glazed, lightly whitewashed glass (covered, intact); NE ~50 % + small W lobe ~5 % roof fully covered by PV panels (other). Large car park S - possibly garden centre / urban glasshouse. | new glasshouse building (under construction/just finished vs AHN, present in 2025): centre/SW ~60 % glazed Venlo roof with whitewash/screens (glass_greenhouse, whitewash_screen); NE ~35 % roof fully covered by PV modules (other); NW edge strip ~5 % PV + small lobe; AHN flat (newer)"
+}

@@ -1,0 +1,201 @@
+case,stratum,agent_label,agent_frac,agent_conf,agent_use,agent_note
+k1245,random,glass,1.0,high,horticulture,
+k1939,random,glass,1.0,high,horticulture,
+k1206,hard,glass,1.0,medium,horticulture,"heavily whitewashed, straight spans; glass/foil"
+k0204,hard,foil,1.0,low,horticulture,glass/foil; whitewashed arched spans
+k1969,random,glass,1.0,high,horticulture,"older glasshouse, whitewashed"
+k1345,random,not,0.0,high,na,bare ground
+k0231,random,not,0.0,high,na,bare ground / earthworks
+k1072,random,glass,1.0,medium,garden_centre,"wide-span sales hall with regular glazing bars; interior not visible, could be opaque"
+k0413,hard,foil,1.0,low,horticulture,"glass/foil arched spans, roof partly open"
+k0458,random,glass,1.0,high,horticulture,
+k1464,hard,not,0.0,low,na,"multi-span roof, PV on alternate facets, other facets look opaque; could be PV-glasshouse"
+k1812,random,not,0.0,high,na,house extension roof
+k1116,random,glass,1.0,high,other,glasshouse in walled estate garden
+k2366,hard,foil,1.0,medium,horticulture,"two-span arched, smooth; glass/foil"
+k1394,hard,foil,1.0,medium,horticulture,"arched milky spans with hoops, glass/foil"
+k0646,random,not,0.0,high,na,"bare ground, construction site"
+k1006,random,not,0.0,high,na,"pasture and barn, no greenhouse"
+k0960,hard,glass,1.0,medium,horticulture,"long narrow greenhouse, faceted panes; glass/foil"
+k1105,random,not,0.0,high,na,manor house
+k1074,random,glass,1.0,high,horticulture,
+k1709,random,glass,1.0,high,horticulture,
+k1792,random,foil,1.0,low,horticulture,"glass/foil; milky span in complex with scalloped (arched) gable ends, see k1796"
+k0224,random,not,0.0,high,na,"bare ground, likely demolished greenhouse site"
+k0501,random,not,0.0,high,na,barn with PV
+k0770,random,not,0.0,high,na,villa / manor
+k0806,random,not,0.0,low,na,dark opaque shed roof partly under trees
+k1017,hard,foil,1.0,low,horticulture,"glass/foil; arched spans with gradient but regular cross lines, possibly polycarbonate"
+k1086,hard,not,0.0,low,na,"blurry, shaded; pitched roof with tile-like rows, looks opaque"
+k0759,hard,glass,1.0,medium,horticulture,"whitewashed, faceted reflections; glass/foil"
+k2261,random,glass,1.0,high,horticulture,whitewashed glass
+k1915,hard,glass,1.0,medium,horticulture,"whitewashed, faceted pattern; glass/foil"
+k1382,random,not,0.0,high,na,rusty shed roof
+k2206,hard,foil,1.0,low,horticulture,"glass/foil; arched translucent house in row of identical houses, panel segments could be polycarbonate"
+k1385,random,not,0.0,high,na,building with PV next to glasshouse
+k1927,hard,glass,1.0,low,horticulture,"glass/foil, single milky gable span"
+k1942,random,glass,1.0,high,horticulture,
+k1277,random,not,0.0,high,na,bare ground beside shed
+k1043,random,glass,1.0,high,horticulture,
+k2359,random,glass,1.0,high,horticulture,older glasshouse
+k1891,hard,cover,0.6000000000000001,low,horticulture,"grey ribbed rows in middle strip, possibly low tunnels/rain cover or just crop rows"
+k1601,random,foil,1.0,medium,horticulture,"milky film with diamond rope pattern, one torn hole"
+k2207,random,glass,0.6000000000000001,high,horticulture,outline includes lawn
+k1817,hard,foil,1.0,medium,horticulture,"arched multi-span, east part brownish cover; glass/foil (polycarbonate possible); garden centre possible"
+k1267,random,not,0.0,high,na,roofless concrete enclosure
+k0180,random,foil,1.0,high,horticulture,single polytunnel
+k1408,random,glass,0.6000000000000001,medium,horticulture,narrow old glasshouses with opaque shed in middle
+k2073,hard,foil,0.6000000000000001,low,other,"glass/foil; two translucent arched spans in farmyard, rest corrugated barn"
+k1065,random,not,0.0,high,na,shed with dark opaque roof in woods
+k0741,random,foil,1.0,medium,horticulture,"~6 m smooth spans with hoop lines, milky; glass/foil"
+k1174,random,glass,1.0,high,horticulture,
+k1562,hard,foil,1.0,medium,horticulture,glass/foil; milky arched spans ~7 m with hoop segments
+k1023,random,glass,1.0,high,horticulture,older Venlo glasshouse
+k0285,random,not,0.0,medium,na,tiled pitched roof under tree shadow
+k0592,random,glass,1.0,high,horticulture,
+k0951,random,not,0.0,high,na,"bare ground, construction site"
+k1681,random,not,0.0,high,na,barn
+k1921,random,foil,1.0,medium,horticulture,"glass/foil, wide arched spans with cross bars"
+k0384,random,glass,1.0,high,hobby,long narrow glasshouse in large garden
+k2430,random,foil,1.0,high,horticulture,polytunnel
+k0983,hard,not,0.0,low,na,long narrow opaque-looking gabled roof in pasture; possibly dirty old glasshouse
+k0663,hard,foil,1.0,low,horticulture,"single wide arch with hoop segments, glossy; glass/foil (could be polycarbonate)"
+k1112,random,not,0.0,high,na,town buildings
+k1924,random,not,0.0,high,na,house with PV
+k1217,hard,foil,1.0,medium,horticulture,multi-span arched film ~5 m spans with hoop segments; glass/foil
+k2069,hard,foil,1.0,medium,horticulture,glass/foil; wrinkled film visible
+k0924,random,glass,1.0,medium,horticulture,"glazed facets alternating with uniform dark-blue facets, possibly PV on roof"
+k0022,random,not,0.0,high,na,flat-roof building in town
+k1110,random,not,0.0,high,na,shed with mossy opaque roof
+k0430,random,not,0.0,high,na,livestock barn
+k1400,hard,foil,1.0,medium,horticulture,"three arched spans with hoop grid, possibly polycarbonate, glass/foil"
+k1530,random,not,0.0,high,na,flat-roof house annex
+k1859,random,glass,1.0,high,horticulture,
+k1608,random,glass,1.0,medium,other,"large transparent geodesic dome, likely zoo/botanical hall; roof may be ETFE"
+k1329,random,glass,1.0,high,horticulture,
+k0522,random,glass,1.0,high,horticulture,
+k0491,random,not,0.0,high,na,dark-roofed barn
+k1632,random,glass,1.0,high,horticulture,screens drawn in places
+k0966,random,glass,1.0,medium,horticulture,alternate facets whitewashed giving stripes
+k0362,random,glass,1.0,high,horticulture,whitewashed Venlo
+k1886,random,glass,1.0,high,horticulture,
+k0616,random,not,0.0,medium,na,mossy barn roof next to glasshouse
+k0167,random,foil,1.0,high,horticulture,multi-span foil
+k0516,random,foil,0.9,medium,horticulture,"smooth white spans, no glazing bars; small building at south end"
+k0279,random,glass,1.0,high,horticulture,whitewashed
+k0219,random,glass,1.0,high,horticulture,old glasshouse
+k0564,hard,foil,1.0,medium,horticulture,two arched spans with hoops; glass/foil
+k0999,random,glass,1.0,high,horticulture,
+k0537,random,foil,1.0,low,horticulture,glass/foil; arched spans with rectangular cells
+k1904,hard,foil,1.0,medium,other,"arched film spans in industrial yard, glass/foil"
+k1613,random,frame,1.0,medium,horticulture,"derelict skeleton, roofing gone, vegetation inside"
+k1350,random,not,0.0,high,na,house
+k0205,random,glass,0.8,medium,other,alternating facet stripes; flat-roof annex in corner
+k0612,random,glass,1.0,high,horticulture,
+k0463,random,glass,1.0,high,horticulture,
+k1550,random,glass,1.0,high,horticulture,
+k1159,random,not,0.0,high,na,shed with rusty corrugated roof
+k2311,hard,foil,1.0,medium,horticulture,strip of arched multi-span tunnel; glass/foil
+k1760,random,glass,1.0,high,horticulture,
+k0957,hard,foil,1.0,medium,horticulture,"pillowed film cells between hoops, ~3 m bays; glass/foil"
+k1050,random,foil,1.0,medium,horticulture,"smooth arched spans with shading gradient, no bars visible; glass/foil"
+k0354,hard,glass,1.0,medium,horticulture,"whitewashed wide-span, flat facets; glass/foil"
+k1124,random,not,0.0,high,na,bare ground
+k2200,random,glass,0.2,low,horticulture,outline mostly yard; small whitewashed glasshouse plus roofless frame part
+k0278,hard,foil,1.0,medium,horticulture,"one tunnel in a row, arched with hoop lines; glass/foil (could be polycarbonate)"
+k2300,random,glass,0.6000000000000001,low,horticulture,"16 m2 sliver at glasshouse edge, outline slightly offset from small annex"
+k1142,random,not,0.0,low,na,"gabled roof in woods with tile-like texture, partly tree-covered; could be old glasshouse"
+k0115,random,not,0.0,high,na,tiled roof
+k0768,random,not,0.0,high,na,house roof with dormers
+k0953,hard,foil,1.0,medium,horticulture,single arched tunnel with hoops; glass/foil (could be polycarbonate)
+k1137,random,glass,1.0,high,horticulture,
+k0704,hard,not,0.0,low,na,dark roof largely under trees; looks like shed/house
+k0916,random,glass,1.0,high,horticulture,
+k0139,random,glass,1.0,high,other,small glasshouse at farmyard
+k1313,hard,foil,1.0,medium,horticulture,"smooth milky span of multi-span greenhouse at nursery, glass/foil"
+k0554,random,not,0.0,high,na,building under construction
+k0015,hard,unsure,0.0,low,hobby,"4 m2 garden object, too blurry; maybe small greenhouse"
+k1943,hard,foil,1.0,medium,horticulture,"glass/foil, separate ribbed tunnels"
+k1029,random,not,0.0,medium,na,shed with green opaque roof
+k0558,random,glass,1.0,high,horticulture,
+k0702,random,glass,1.0,high,horticulture,
+k1455,random,not,0.0,high,na,flat-roof building
+k0136,random,glass,1.0,high,horticulture,older glasshouse
+k0043,random,glass,1.0,high,horticulture,
+k0402,random,glass,1.0,medium,garden_centre,whitewashed Venlo-like facets with pane lines next to car park; could be light corrugated roof
+k0848,random,foil,0.7000000000000001,high,horticulture,"polytunnels, several spans uncovered (bare hoops), torn film"
+k0871,random,not,0.0,high,na,flat-roof garden building
+k0985,hard,foil,1.0,medium,horticulture,smooth arched wide spans; glass/foil
+k1985,hard,foil,1.0,medium,horticulture,"glass/foil, wide arched spans"
+k1061,hard,glass,0.6000000000000001,medium,horticulture,flat bright/dark facets; west part opaque building; glass/foil
+k0781,random,glass,1.0,high,horticulture,
+k0673,random,not,0.0,high,na,small utility building
+k0194,random,not,0.0,high,na,building with PV
+k0862,random,not,0.0,high,na,shed with PV
+k2163,random,glass,1.0,high,horticulture,
+k1845,random,not,0.0,medium,na,corrugated shed roof with mixed/translucent sheets
+k2326,hard,glass,1.0,medium,horticulture,arched rigid panels (polycarbonate?); glass/foil
+k1232,random,glass,0.2,medium,horticulture,"small glass section, rest barns with skylights; nursery"
+k1691,random,not,0.0,high,na,"bare field, possibly former greenhouse site"
+k1272,random,foil,1.0,medium,horticulture,"multi-span arched, greenish tint; foil or polycarbonate"
+k0257,random,glass,1.0,high,horticulture,
+k0964,hard,glass,0.30000000000000004,low,hobby,small glazed structure at SW end; rest of outline trees/garden
+k0644,random,cover,1.0,medium,horticulture,shade net over nursery bed
+k0773,hard,foil,1.0,medium,horticulture,arched tunnel with hoops; glass/foil
+k2286,hard,glass,1.0,medium,horticulture,arched rigid panels (polycarbonate?); glass/foil; same site as k2267
+k1687,random,glass,1.0,high,horticulture,
+k2362,random,not,0.0,high,na,shed
+k1722,random,glass,1.0,high,horticulture,whitewashed
+k0192,random,glass,0.6000000000000001,low,other,estate building with glazed central pitched roof; orangery/glasshouse or skylight roof (not)
+k0094,random,glass,1.0,medium,horticulture,"pane rows on sunlit facets, see-through on others; could be PV-covered roof"
+k0153,random,not,0.0,high,na,light corrugated shed roof
+k2384,random,not,0.0,medium,na,barn; narrow north strip with skylights/possibly old glass
+k0729,random,foil,1.0,medium,horticulture,smooth wide spans with torn holes; glass/foil
+k0698,random,not,0.0,medium,na,opaque processing hall alongside glasshouse
+k1085,random,glass,1.0,high,horticulture,
+k2220,random,glass,1.0,high,horticulture,
+k1754,random,foil,1.0,high,horticulture,twin polytunnels
+k1592,random,glass,1.0,high,horticulture,
+k0165,random,foil,1.0,high,horticulture,"multi-span foil, wrinkles"
+k1117,random,not,0.0,high,na,villa with PV and roof lights
+k1545,random,not,0.0,high,na,bare ground strip in orchard
+k1949,random,not,0.0,high,na,house flat roof
+k0326,random,glass,0.5,medium,garden_centre,outline = glasshouse plus flat-roof shop building
+k1439,random,foil,1.0,medium,horticulture,dark arched film tunnel
+k2393,hard,cover,0.5,low,hobby,"glass cold frames (not walk-in) in walled garden, outline partly offset"
+k1833,hard,foil,1.0,medium,horticulture,two wide arched milky spans with gradient; glass/foil
+k2385,random,not,0.0,high,na,house with PV
+k1623,hard,glass,1.0,low,other,"gable roof: N slope shows glazing-bar pattern, S slope saturated white (reflection or opaque); could be shed"
+k0335,hard,foil,1.0,medium,horticulture,"freestanding arched tunnel in a row, hoops ~1.2 m; glass/foil (could be polycarbonate)"
+k1209,hard,glass,1.0,low,research,"small clear-roofed unit in row of test structures; grass seen through, could be bare frame"
+k1306,random,not,0.0,medium,na,shed with opaque gable roof
+k0433,random,glass,1.0,high,horticulture,
+k0379,random,not,0.0,high,na,house
+k2050,random,glass,1.0,high,horticulture,
+k0036,hard,foil,1.0,low,horticulture,"glass/foil: smooth arched spans ~3.3 m, no ridge, hoops; narrow for foil"
+k2111,random,glass,1.0,high,horticulture,partly whitewashed
+k0542,random,glass,1.0,high,horticulture,
+k1504,random,not,0.0,high,na,church/building
+k2358,random,glass,1.0,medium,horticulture,wide-span whitewashed; glass/foil
+k2183,random,glass,1.0,high,horticulture,
+k0242,random,glass,1.0,high,horticulture,whitewashed
+k1203,random,not,0.0,high,na,garage / flat roof extension
+k1773,random,glass,1.0,high,horticulture,
+k0149,random,foil,1.0,low,horticulture,bright white opaque film hall at farm; could be storage tent (not)
+k1955,random,not,0.0,medium,na,shed with light corrugated roof
+k1919,random,glass,1.0,medium,other,narrow glasshouse in walled estate garden
+k0524,hard,glass,1.0,low,horticulture,grey segmented roof among similar rows; could be opaque light roof
+k1056,random,not,0.0,high,na,villa / manor house
+k1807,hard,not,0.0,low,na,dark-roof shed; south strip with white grid could be glazed lean-to
+k1307,random,glass,1.0,high,horticulture,
+k0638,random,not,0.0,high,na,bare ground
+k0025,random,not,0.0,high,na,tiled roof building
+k0879,random,glass,0.4,low,hobby,small glazed lean-to with plants visible; rest of outline is tiled shed
+k0556,hard,glass,0.7000000000000001,low,horticulture,"derelict, trees growing through roof"
+k1260,random,glass,1.0,high,horticulture,
+k1182,random,glass,1.0,high,horticulture,
+k0874,random,glass,0.7000000000000001,high,horticulture,outline includes building/yard on west side
+k1956,random,not,0.0,high,na,barn with skylight strips
+k1737,random,glass,1.0,high,horticulture,partly whitewashed
+k2424,random,not,0.0,high,na,shed with PV roof
+k1564,hard,foil,1.0,medium,horticulture,glass/foil; wide milky arched spans

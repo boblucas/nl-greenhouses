@@ -1,0 +1,82 @@
+case,stratum,agent_label,agent_frac,agent_conf,agent_use,agent_note
+k0823,"greenhouse, low conf",glass,1.0,low,horticulture,opaque-white 2-span roof ~3.2 m spans next to glasshouses; could be light corrugated shed roof
+k1652,off-register greenhouse,glass,1.0,medium,other,small glasshouse in field near allotments
+k1000,no-greenhouse class,unsure,0.0,low,na,covered by tree canopy; possible small greenhouse beneath
+k2218,"not, unsure",not,0.0,medium,na,tiny garden shed with dark roof
+k0437,"not, unsure",not,0.0,low,na,light corrugated roof annex; could be translucent polycarbonate
+k0804,no-greenhouse class,unsure,0.0,low,na,"outline in woodland, no roof visible under canopy"
+k1676,no-greenhouse class,unsure,0.0,low,na,"6 m2 in deep shadow, no structure visible"
+k2400,off-register greenhouse,glass,0.2,low,hobby,mostly tiled shed and shade; small glass section at east end
+k0742,"not, unsure",not,0.0,medium,na,"estate outbuilding under trees, opaque roof"
+k0063,no-greenhouse class,cover,1.0,medium,horticulture,"orchard rain/hail cover structure with wires, covers rolled up"
+k0398,no-greenhouse class,frame,1.0,medium,horticulture,"Venlo-type skeleton, ground/grass visible, no glazing sheen; could be very clear glass"
+k0622,"not, unsure",not,0.0,medium,na,residential outbuildings with small glazed skylight/extension
+k0192,"greenhouse, low conf",glass,0.6000000000000001,low,other,estate building with glazed central pitched roof; orangery/glasshouse or skylight roof (not)
+k2082,no-greenhouse class,frame,0.8,low,horticulture,"narrow roofless frame structure at nursery, possibly cold frames without lights"
+k0687,"not, unsure",not,0.0,medium,na,light corrugated lean-to roof
+k2041,off-register greenhouse,glass,0.6000000000000001,medium,horticulture,"derelict, many panes missing"
+k0388,"greenhouse, low conf",glass,0.30000000000000004,low,hobby,"outline mostly house/outbuilding; gabled glass section at south end, could be conservatory"
+k0457,"not, unsure",not,0.0,medium,na,opaque corrugated roof annex next to glasshouse
+k0791,no-greenhouse class,cover,1.0,medium,horticulture,film over low nursery bed frame; foil possible if walk-in
+k1233,"not, unsure",not,0.0,low,na,"dark opaque arched tunnel, likely storage tent; foil possible"
+k1573,"greenhouse, low conf",glass,1.0,low,garden_centre,"large sales hall by car park, PV on alternate facets; white facets may be opaque"
+k1955,"not, unsure",not,0.0,medium,na,shed with light corrugated roof
+k1900,"not, unsure",not,0.0,medium,na,"translucent canopy over square/parking, trussed grid"
+k1026,off-register greenhouse,glass,0.7000000000000001,low,hobby,"shaded by trees; pitched translucent roof with reflections, west part trees"
+k2389,no-greenhouse class,unsure,0.0,low,na,long greenish roof under tree shadows; green corrugated shed vs tinted glass undecidable
+k0792,"not, unsure",not,0.0,medium,na,school/institutional building; small glazed roof section and PV
+k0199,"not, unsure",not,0.0,medium,na,"11 m2 garden shed, opaque grey roof"
+k1613,no-greenhouse class,frame,1.0,medium,horticulture,"derelict skeleton, roofing gone, vegetation inside"
+k1405,"greenhouse, low conf",glass,0.8,low,horticulture,derelict; low grey pane grid with dark gaps (missing panes); could be paved slab of demolished greenhouse
+k2028,no-greenhouse class,cover,0.6000000000000001,medium,horticulture,narrow white rain-cover strips over crop rows with gaps; could be tall tunnels
+k0524,off-register greenhouse,glass,1.0,low,horticulture,grey segmented roof among similar rows; could be opaque light roof
+k0321,no-greenhouse class,frame,1.0,medium,horticulture,unroofed greenhouse skeleton with plants inside; small central glazed section; could be derelict glass
+k0149,"greenhouse, low conf",foil,1.0,low,horticulture,bright white opaque film hall at farm; could be storage tent (not)
+k0904,off-register greenhouse,glass,0.4,low,hobby,"only SW slope visibly glazed; rest mossy/covered, possibly shade mat over glass"
+k1685,"not, unsure",not,0.0,low,na,"green opaque two-span arched tunnel, likely storage tent; foil possible"
+k2048,off-register greenhouse,glass,0.5,low,horticulture,"one roof slope glazed, other opaque grey; possibly PV or whitewash"
+k2270,off-register greenhouse,glass,0.6000000000000001,medium,horticulture,"derelict, many panes missing"
+k0518,no-greenhouse class,frame,0.8,medium,horticulture,roofless skeleton over soil; east end still glazed
+k0941,"greenhouse, low conf",glass,0.2,low,other,building complex with a glass-roofed greenhouse-like hall; could be conservatory/orangery (not)
+k2115,"not, unsure",not,0.0,medium,na,tiny outline on bare ground
+k0179,off-register greenhouse,glass,1.0,medium,hobby,small glasshouse in allotment/garden
+k0931,"not, unsure",not,0.0,medium,na,"small opaque-roof building between glasshouses, in shadow"
+k1661,no-greenhouse class,frame,1.0,high,horticulture,skeleton without roofing
+k1700,"not, unsure",not,0.0,medium,na,"trees, shadow and shed corner"
+k2015,"not, unsure",not,0.0,medium,na,long narrow shed with opaque corrugated roof
+k2191,off-register greenhouse,glass,0.30000000000000004,low,hobby,"narrow garden greenhouse on edge, rest garden with tree"
+k2235,no-greenhouse class,unsure,0.0,low,na,roof hidden under tree canopy
+k1356,no-greenhouse class,frame,1.0,low,horticulture,"hoop structure without film, crop visible; could be retracted rain cover (cover)"
+k1574,off-register greenhouse,glass,1.0,medium,hobby,small glasshouse in tree shadow at farm
+k1195,no-greenhouse class,cover,0.7000000000000001,medium,horticulture,low tunnels ~1.5 m rows in field; SW part bare grass
+k0990,"greenhouse, low conf",glass,0.30000000000000004,low,other,"mostly tiled building; white ribbed annex likely whitewashed glass, could be light corrugated roof"
+k2282,"greenhouse, low conf",glass,0.30000000000000004,low,horticulture,"derelict, overgrown with trees; few roof strips remain"
+k0515,"not, unsure",not,0.0,medium,na,small building under trees
+k0591,"not, unsure",not,0.0,medium,na,opaque hall with PV beside glasshouse
+k2033,no-greenhouse class,unsure,0.0,low,na,"urban back garden in deep shade, roof not visible"
+k1417,no-greenhouse class,frame,1.0,low,horticulture,"regular grid structure over crop rows, no roofing; could be uncovered rain/hail cover frame (cover)"
+k1966,off-register greenhouse,glass,0.7000000000000001,low,horticulture,"shaded long narrow structure with glazing-bar pattern, possibly old glasshouse or shed"
+k2113,"not, unsure",not,0.0,medium,na,shed under trees
+k0566,no-greenhouse class,unsure,0.0,low,na,"under trees and in shade, roof not visible"
+k2132,off-register greenhouse,glass,0.8,low,other,"old glasshouse under trees, partly obscured"
+k0101,off-register greenhouse,glass,1.0,low,hobby,narrow lean-to behind house; could be translucent corrugated shed
+k0891,"greenhouse, low conf",glass,0.30000000000000004,low,horticulture,"row of small low glazed frames between earth berms, rest grass strip; glass/cover"
+k2135,"greenhouse, low conf",glass,1.0,low,other,"ridged roof with pane pattern, no interior visible; could be opaque roof in business yard"
+k0879,off-register greenhouse,glass,0.4,low,hobby,small glazed lean-to with plants visible; rest of outline is tiled shed
+k1252,"not, unsure",not,0.0,medium,na,"old shed, opaque roof"
+k0698,"not, unsure",not,0.0,medium,na,opaque processing hall alongside glasshouse
+k1657,no-greenhouse class,frame,1.0,high,horticulture,"skeleton without roofing, grass inside"
+k2151,"not, unsure",not,0.0,medium,na,shed with light opaque roof next to glasshouse
+k0438,"not, unsure",not,0.0,medium,na,small opaque shed in shade
+k0964,"greenhouse, low conf",glass,0.30000000000000004,low,hobby,small glazed structure at SW end; rest of outline trees/garden
+k1880,no-greenhouse class,unsure,0.5,low,other,dark rowed structure: PV array or glasshouse with blackout screens; rest of outline garden
+k2172,no-greenhouse class,frame,1.0,high,horticulture,skeleton without roofing
+k1402,"not, unsure",not,0.0,medium,na,"long shed, opaque corrugated roof"
+k0825,"greenhouse, low conf",glass,1.0,low,other,"fully translucent ribbed roof with trusses visible, in village by car park; could be polycarbonate hall"
+k1913,off-register greenhouse,glass,1.0,medium,other,"small gable glasshouse, plants visible"
+k1209,"greenhouse, low conf",glass,1.0,low,research,"small clear-roofed unit in row of test structures; grass seen through, could be bare frame"
+k0195,no-greenhouse class,unsure,0.0,low,other,roof hidden by trees and shade
+k1462,no-greenhouse class,unsure,0.0,low,na,"D-shaped structure under trees and deep shade; roof material not visible, possibly old conservatory/orangery"
+k2063,"not, unsure",not,0.0,medium,na,shed with corrugated roof in shade
+k2393,no-greenhouse class,cover,0.5,low,hobby,"glass cold frames (not walk-in) in walled garden, outline partly offset"
+k0604,"greenhouse, low conf",glass,0.5,low,horticulture,"north half glass; south half wider arched spans, likely foil"

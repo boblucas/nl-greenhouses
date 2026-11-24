@@ -1,0 +1,20 @@
+[project]
+name = "kassen"
+version = "1.0.0"
+description = "National inventory of Dutch glass greenhouses in use from 2026 aerial photos (detector, classifier, enrichment)"
+requires-python = ">=3.12"
+# versions used to build the 2026 product (tested together)
+dependencies = [
+    "torch>=2.14", "segmentation-models-pytorch>=0.6", "timm>=1.0.31",
+    "numpy>=2.5", "scipy>=1.18", "pandas>=3.1", "pyarrow>=26", "scikit-learn>=1.9", "scikit-image>=0.26",
+    "opencv-python-headless>=5.0", "pillow>=13", "requests>=2.34",
+    "geopandas>=1.2", "shapely>=2.2", "pyogrio>=0.13", "pyproj>=3.8", "rasterio>=1.5",
+    "laspy>=2.7", "lazrs>=0.8",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

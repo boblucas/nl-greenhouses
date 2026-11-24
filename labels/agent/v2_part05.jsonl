@@ -1,0 +1,204 @@
+{"case": "k1020", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "flat roof industrial hall", "sheet": "sheet_0170"}
+{"case": "k1021", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "small shed with opaque pitched roof", "sheet": "sheet_0170"}
+{"case": "k1022", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "house with dark roof", "sheet": "sheet_0170"}
+{"case": "k1023", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "older Venlo glasshouse", "sheet": "sheet_0170"}
+{"case": "k1024", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0170"}
+{"case": "k1025", "label": "foil", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "single-span polytunnel", "sheet": "sheet_0170"}
+{"case": "k1026", "label": "glass", "frac": 0.7, "conf": "low", "use": "hobby", "note": "shaded by trees; pitched translucent roof with reflections, west part trees", "sheet": "sheet_0171"}
+{"case": "k1027", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "townhouse/building", "sheet": "sheet_0171"}
+{"case": "k1028", "label": "glass", "frac": 1.0, "conf": "medium", "use": "hobby", "note": "small glasshouse with white glazing bars", "sheet": "sheet_0171"}
+{"case": "k1029", "label": "not", "frac": 0.0, "conf": "medium", "use": "na", "note": "shed with green opaque roof", "sheet": "sheet_0171"}
+{"case": "k1030", "label": "foil", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "multi-span foil greenhouse", "sheet": "sheet_0171"}
+{"case": "k1031", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "dark roof / PV panels on building", "sheet": "sheet_0171"}
+{"case": "k1032", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "house with tiled roof", "sheet": "sheet_0172"}
+{"case": "k1033", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "bare arable field, no structure", "sheet": "sheet_0172"}
+{"case": "k1034", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0172"}
+{"case": "k1035", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "small multi-span glasshouse in garden near buildings", "sheet": "sheet_0172"}
+{"case": "k1036", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "shed with dark opaque roof", "sheet": "sheet_0172"}
+{"case": "k1037", "label": "glass", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "whitewashed glass, regular panes", "sheet": "sheet_0172"}
+{"case": "k1038", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "barn with dark roof and skylights", "sheet": "sheet_0173"}
+{"case": "k1039", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "older glasshouse, partly whitewashed", "sheet": "sheet_0173"}
+{"case": "k1040", "label": "foil", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "single-span arched tunnel with hoops", "sheet": "sheet_0173"}
+{"case": "k1041", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "bare sand / construction ground", "sheet": "sheet_0173"}
+{"case": "k1042", "label": "glass", "frac": 0.5, "conf": "medium", "use": "horticulture", "note": "west half whitewashed glass spans, east half opaque dark roof", "sheet": "sheet_0173"}
+{"case": "k1043", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0173"}
+{"case": "k1044", "label": "glass", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "heavily whitewashed; ~3-4 m spans with pane segments, glass/foil", "sheet": "sheet_0174"}
+{"case": "k1045", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0174"}
+{"case": "k1046", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "shed with opaque/PV roof", "sheet": "sheet_0174"}
+{"case": "k1047", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "barn with opaque roof", "sheet": "sheet_0174"}
+{"case": "k1048", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "older glasshouse, some panes patched", "sheet": "sheet_0174"}
+{"case": "k1049", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0174"}
+{"case": "k1050", "label": "foil", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "smooth arched spans with shading gradient, no bars visible; glass/foil", "sheet": "sheet_0175"}
+{"case": "k1051", "label": "foil", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "multi-span arched film, ~6 m spans", "sheet": "sheet_0175"}
+{"case": "k1052", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0175"}
+{"case": "k1053", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "building with tiled roof", "sheet": "sheet_0175"}
+{"case": "k1054", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0175"}
+{"case": "k1055", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "shed with PV panels", "sheet": "sheet_0175"}
+{"case": "k1056", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "villa / manor house", "sheet": "sheet_0176"}
+{"case": "k1057", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "older glasshouse, darker section in north half", "sheet": "sheet_0176"}
+{"case": "k1058", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0176"}
+{"case": "k1059", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "arable field strip", "sheet": "sheet_0176"}
+{"case": "k1060", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "whitewashed glass, blue patches (tarps/screens)", "sheet": "sheet_0176"}
+{"case": "k1061", "label": "glass", "frac": 0.6, "conf": "medium", "use": "horticulture", "note": "flat bright/dark facets; west part opaque building; glass/foil", "sheet": "sheet_0176"}
+{"case": "k1062", "label": "foil", "frac": 1.0, "conf": "low", "use": "horticulture", "note": "milky ~6 m spans, no glazing bars visible; glass/foil", "sheet": "sheet_0177"}
+{"case": "k1063", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0177"}
+{"case": "k1064", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "industrial hall with skylight strip", "sheet": "sheet_0177"}
+{"case": "k1065", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "shed with dark opaque roof in woods", "sheet": "sheet_0177"}
+{"case": "k1066", "label": "not", "frac": 0.0, "conf": "medium", "use": "na", "note": "orchard without visible cover; possibly rolled-up hail nets", "sheet": "sheet_0177"}
+{"case": "k1067", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "shed with dark roof", "sheet": "sheet_0177"}
+{"case": "k1068", "label": "foil", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "multi-span polytunnel with hoops", "sheet": "sheet_0178"}
+{"case": "k1069", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0178"}
+{"case": "k1070", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0178"}
+{"case": "k1071", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "bare ground, greenhouse demolished", "sheet": "sheet_0178"}
+{"case": "k1072", "label": "glass", "frac": 1.0, "conf": "medium", "use": "garden_centre", "note": "wide-span sales hall with regular glazing bars; interior not visible, could be opaque", "sheet": "sheet_0178"}
+{"case": "k1073", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "barn with PV and corrugated roof", "sheet": "sheet_0178"}
+{"case": "k1074", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0179"}
+{"case": "k1075", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "town building with tower", "sheet": "sheet_0179"}
+{"case": "k1076", "label": "glass", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "heavily whitewashed, ~3 m spans within glasshouse complex", "sheet": "sheet_0179"}
+{"case": "k1077", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "shed with dark roof", "sheet": "sheet_0179"}
+{"case": "k1078", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "house/farm building", "sheet": "sheet_0179"}
+{"case": "k1079", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "house with dark roof", "sheet": "sheet_0179"}
+{"case": "k1080", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "shed with PV", "sheet": "sheet_0180"}
+{"case": "k1081", "label": "glass", "frac": 0.3, "conf": "medium", "use": "horticulture", "note": "barn with PV strips; south part is a glasshouse section", "sheet": "sheet_0180"}
+{"case": "k1082", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0180"}
+{"case": "k1083", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0180"}
+{"case": "k1084", "label": "foil", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "multi-span arched film ~5-6 m spans; glass/foil", "sheet": "sheet_0180"}
+{"case": "k1085", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0180"}
+{"case": "k1086", "label": "not", "frac": 0.0, "conf": "low", "use": "na", "note": "blurry, shaded; pitched roof with tile-like rows, looks opaque", "sheet": "sheet_0181"}
+{"case": "k1087", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "partly whitewashed", "sheet": "sheet_0181"}
+{"case": "k1088", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0181"}
+{"case": "k1089", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0181"}
+{"case": "k1090", "label": "glass", "frac": 0.6, "conf": "low", "use": "horticulture", "note": "two gabled translucent houses with visible trusses (glass/foil); north part is bare frame", "sheet": "sheet_0181"}
+{"case": "k1091", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "shed with opaque roof", "sheet": "sheet_0181"}
+{"case": "k1092", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0182"}
+{"case": "k1093", "label": "glass", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "whitewashed, straight ~3.5 m spans", "sheet": "sheet_0182"}
+{"case": "k1094", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "barn with skylights and PV", "sheet": "sheet_0182"}
+{"case": "k1095", "label": "not", "frac": 0.0, "conf": "medium", "use": "na", "note": "shed with rusty opaque roof under tree", "sheet": "sheet_0182"}
+{"case": "k1096", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "field strip", "sheet": "sheet_0182"}
+{"case": "k1097", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "industrial hall", "sheet": "sheet_0182"}
+{"case": "k1098", "label": "not", "frac": 0.0, "conf": "medium", "use": "na", "note": "shed with dark roof; NE end lighter panel, possibly small glazed section", "sheet": "sheet_0183"}
+{"case": "k1099", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0183"}
+{"case": "k1100", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "house next to glasshouse", "sheet": "sheet_0183"}
+{"case": "k1101", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0183"}
+{"case": "k1102", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "barn with metal roof", "sheet": "sheet_0183"}
+{"case": "k1103", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "houses with PV", "sheet": "sheet_0183"}
+{"case": "k1104", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "barn with dark roof", "sheet": "sheet_0184"}
+{"case": "k1105", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "manor house", "sheet": "sheet_0184"}
+{"case": "k1106", "label": "glass", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "old weathered glasshouse, some patched/opaque panes", "sheet": "sheet_0184"}
+{"case": "k1107", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "bare sand", "sheet": "sheet_0184"}
+{"case": "k1108", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0184"}
+{"case": "k1109", "label": "glass", "frac": 0.9, "conf": "medium", "use": "horticulture", "note": "north half clear-roofed section over dark floor (could be bare frame), south half whitewashed glasshouse", "sheet": "sheet_0184"}
+{"case": "k1110", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "shed with mossy opaque roof", "sheet": "sheet_0185"}
+{"case": "k1111", "label": "foil", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "polytunnel in a row of tunnels", "sheet": "sheet_0185"}
+{"case": "k1112", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "town buildings", "sheet": "sheet_0185"}
+{"case": "k1113", "label": "unsure", "frac": 0.0, "conf": "low", "use": "na", "note": "grey weathered roof with ~1.5x2 m pane grid, no interior visible: old dirty glasshouse or cement-sheet roof", "sheet": "sheet_0185"}
+{"case": "k1114", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0185"}
+{"case": "k1115", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "barn with metal roof", "sheet": "sheet_0185"}
+{"case": "k1116", "label": "glass", "frac": 1.0, "conf": "high", "use": "other", "note": "glasshouse in walled estate garden", "sheet": "sheet_0186"}
+{"case": "k1117", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "villa with PV and roof lights", "sheet": "sheet_0186"}
+{"case": "k1118", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0186"}
+{"case": "k1119", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "shed", "sheet": "sheet_0186"}
+{"case": "k1120", "label": "glass", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "old glasshouse with debris/patches on roof, possibly partly derelict", "sheet": "sheet_0186"}
+{"case": "k1121", "label": "not", "frac": 0.0, "conf": "low", "use": "na", "note": "gabled roof with fine transverse ribs like neighbouring corrugated barns; could be old glasshouse", "sheet": "sheet_0186"}
+{"case": "k1122", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "whitewashed small glasshouse", "sheet": "sheet_0187"}
+{"case": "k1123", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "house roof with skylights", "sheet": "sheet_0187"}
+{"case": "k1124", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "bare ground", "sheet": "sheet_0187"}
+{"case": "k1125", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "bare ground", "sheet": "sheet_0187"}
+{"case": "k1126", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0187"}
+{"case": "k1127", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0187"}
+{"case": "k1128", "label": "not", "frac": 0.0, "conf": "medium", "use": "na", "note": "small house/shed in woods, shaded opaque roof", "sheet": "sheet_0188"}
+{"case": "k1129", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "partly whitewashed / screens", "sheet": "sheet_0188"}
+{"case": "k1130", "label": "glass", "frac": 0.9, "conf": "medium", "use": "other", "note": "old glasshouse in woods, some panes missing (derelict)", "sheet": "sheet_0188"}
+{"case": "k1131", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0188"}
+{"case": "k1132", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "water tank / silo", "sheet": "sheet_0188"}
+{"case": "k1133", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "field strip", "sheet": "sheet_0188"}
+{"case": "k1134", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "large house / manor", "sheet": "sheet_0189"}
+{"case": "k1135", "label": "glass", "frac": 0.7, "conf": "high", "use": "horticulture", "note": "north strip is opaque barn", "sheet": "sheet_0189"}
+{"case": "k1136", "label": "glass", "frac": 0.7, "conf": "medium", "use": "horticulture", "note": "NW part gabled glass spans, SE part opaque roof", "sheet": "sheet_0189"}
+{"case": "k1137", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0189"}
+{"case": "k1138", "label": "not", "frac": 0.0, "conf": "medium", "use": "na", "note": "dark opaque roof of shed", "sheet": "sheet_0189"}
+{"case": "k1139", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0189"}
+{"case": "k1140", "label": "foil", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "polytunnel in a row of tunnels", "sheet": "sheet_0190"}
+{"case": "k1141", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "round flat-roofed building", "sheet": "sheet_0190"}
+{"case": "k1142", "label": "not", "frac": 0.0, "conf": "low", "use": "na", "note": "gabled roof in woods with tile-like texture, partly tree-covered; could be old glasshouse", "sheet": "sheet_0190"}
+{"case": "k1143", "label": "glass", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "grey Venlo spans ~3.3 m, screens closed or dirty glass, some replaced panes", "sheet": "sheet_0190"}
+{"case": "k1144", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0190"}
+{"case": "k1145", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0190"}
+{"case": "k1146", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0191"}
+{"case": "k1147", "label": "glass", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "milky roof with regular pane grid, whitewashed glass or polycarbonate", "sheet": "sheet_0191"}
+{"case": "k1148", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "flat-roofed building next to glasshouses", "sheet": "sheet_0191"}
+{"case": "k1149", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "bare sand / soil heap", "sheet": "sheet_0191"}
+{"case": "k1150", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0191"}
+{"case": "k1151", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "bare sand", "sheet": "sheet_0191"}
+{"case": "k1152", "label": "not", "frac": 0.0, "conf": "medium", "use": "na", "note": "shaded dark flat roof of outbuilding", "sheet": "sheet_0192"}
+{"case": "k1153", "label": "glass", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "arched wide spans with crisp glazing bars; glass/foil", "sheet": "sheet_0192"}
+{"case": "k1154", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "whitewashed, regular pane grid", "sheet": "sheet_0192"}
+{"case": "k1155", "label": "glass", "frac": 0.4, "conf": "high", "use": "horticulture", "note": "north part glasshouse, rest opaque barn/house", "sheet": "sheet_0192"}
+{"case": "k1156", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "town buildings", "sheet": "sheet_0192"}
+{"case": "k1157", "label": "glass", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "old weathered glasshouse with patched panes", "sheet": "sheet_0192"}
+{"case": "k1158", "label": "not", "frac": 0.0, "conf": "medium", "use": "na", "note": "dark shaded rectangle under trees (pond or dark roof), no glazing", "sheet": "sheet_0193"}
+{"case": "k1159", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "shed with rusty corrugated roof", "sheet": "sheet_0193"}
+{"case": "k1160", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0193"}
+{"case": "k1161", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "older glasshouse, partly whitewashed", "sheet": "sheet_0193"}
+{"case": "k1162", "label": "foil", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "two ~5 m arched spans with gradient and hoop segments; glass/foil", "sheet": "sheet_0193"}
+{"case": "k1163", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "castle / manor", "sheet": "sheet_0193"}
+{"case": "k1164", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0194"}
+{"case": "k1165", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "bare paved/sand yard", "sheet": "sheet_0194"}
+{"case": "k1166", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "barn with mossy opaque roof", "sheet": "sheet_0194"}
+{"case": "k1167", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "small outline inside older glasshouse", "sheet": "sheet_0194"}
+{"case": "k1168", "label": "unsure", "frac": 0.0, "conf": "low", "use": "na", "note": "roof hidden under trees and shade, cannot see covering", "sheet": "sheet_0194"}
+{"case": "k1169", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0194"}
+{"case": "k1170", "label": "cover", "frac": 0.4, "conf": "medium", "use": "horticulture", "note": "field rain-cover system: east part covered with narrow film strips, west part bare hoops/frames", "sheet": "sheet_0195"}
+{"case": "k1171", "label": "glass", "frac": 1.0, "conf": "high", "use": "research", "note": "compartmented glasshouse strip next to institutional building", "sheet": "sheet_0195"}
+{"case": "k1172", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "round tank with conical roof", "sheet": "sheet_0195"}
+{"case": "k1173", "label": "not", "frac": 0.0, "conf": "low", "use": "na", "note": "small garden structure with dark roof and white gable boards; could be hobby greenhouse", "sheet": "sheet_0195"}
+{"case": "k1174", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0195"}
+{"case": "k1175", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "whitewashed, pane grid visible", "sheet": "sheet_0195"}
+{"case": "k1176", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "partly whitewashed", "sheet": "sheet_0196"}
+{"case": "k1177", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "bare ground", "sheet": "sheet_0196"}
+{"case": "k1178", "label": "foil", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "single arched milky tunnel in a row of tunnels", "sheet": "sheet_0196"}
+{"case": "k1179", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "bare ground", "sheet": "sheet_0196"}
+{"case": "k1180", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "grass field and yard", "sheet": "sheet_0196"}
+{"case": "k1181", "label": "not", "frac": 0.0, "conf": "medium", "use": "na", "note": "shaded dark roof of house/outbuilding", "sheet": "sheet_0196"}
+{"case": "k1182", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0197"}
+{"case": "k1183", "label": "glass", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "whitewashed, flat pane facets", "sheet": "sheet_0197"}
+{"case": "k1184", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0197"}
+{"case": "k1185", "label": "glass", "frac": 0.8, "conf": "high", "use": "horticulture", "note": "north strip opaque green roof", "sheet": "sheet_0197"}
+{"case": "k1186", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "bare sand", "sheet": "sheet_0197"}
+{"case": "k1187", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0197"}
+{"case": "k1188", "label": "not", "frac": 0.0, "conf": "medium", "use": "na", "note": "dilapidated sheds with opaque roofs", "sheet": "sheet_0198"}
+{"case": "k1189", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "house with tiled roof", "sheet": "sheet_0198"}
+{"case": "k1190", "label": "not", "frac": 0.0, "conf": "medium", "use": "na", "note": "house roof partly under trees", "sheet": "sheet_0198"}
+{"case": "k1191", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0198"}
+{"case": "k1192", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0198"}
+{"case": "k1193", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "dark roof with skylight strips", "sheet": "sheet_0198"}
+{"case": "k1194", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "barn with corrugated roof and skylights", "sheet": "sheet_0199"}
+{"case": "k1195", "label": "cover", "frac": 0.7, "conf": "medium", "use": "horticulture", "note": "low tunnels ~1.5 m rows in field; SW part bare grass", "sheet": "sheet_0199"}
+{"case": "k1196", "label": "foil", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "multi-span arched film, partly dark/green film or shade cloth", "sheet": "sheet_0199"}
+{"case": "k1197", "label": "foil", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "arched milky ~6 m spans with hoops; glass/foil", "sheet": "sheet_0199"}
+{"case": "k1198", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0199"}
+{"case": "k1199", "label": "glass", "frac": 1.0, "conf": "high", "use": "hobby", "note": "small garden glasshouse", "sheet": "sheet_0199"}
+{"case": "k1200", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "whitewashed Venlo", "sheet": "sheet_0200"}
+{"case": "k1201", "label": "glass", "frac": 1.0, "conf": "high", "use": "hobby", "note": "glasshouse in large garden", "sheet": "sheet_0200"}
+{"case": "k1202", "label": "glass", "frac": 1.0, "conf": "medium", "use": "hobby", "note": "glasshouse partly under tree branches, bars visible", "sheet": "sheet_0200"}
+{"case": "k1203", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "garage / flat roof extension", "sheet": "sheet_0200"}
+{"case": "k1204", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "barn with corrugated roof next to glasshouse", "sheet": "sheet_0200"}
+{"case": "k1205", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "house", "sheet": "sheet_0200"}
+{"case": "k1206", "label": "glass", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "heavily whitewashed, straight spans; glass/foil", "sheet": "sheet_0201"}
+{"case": "k1207", "label": "foil", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "multi-span ~6 m arched spans with hoop segments; glass/foil", "sheet": "sheet_0201"}
+{"case": "k1208", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0201"}
+{"case": "k1209", "label": "glass", "frac": 1.0, "conf": "low", "use": "research", "note": "small clear-roofed unit in row of test structures; grass seen through, could be bare frame", "sheet": "sheet_0201"}
+{"case": "k1210", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "whitewashed Venlo", "sheet": "sheet_0201"}
+{"case": "k1211", "label": "not", "frac": 0.0, "conf": "medium", "use": "na", "note": "long barn with dark opaque roof", "sheet": "sheet_0201"}
+{"case": "k1212", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "small glasshouse with glazing bars", "sheet": "sheet_0202"}
+{"case": "k1213", "label": "glass", "frac": 1.0, "conf": "high", "use": "horticulture", "note": "", "sheet": "sheet_0202"}
+{"case": "k1214", "label": "glass", "frac": 1.0, "conf": "medium", "use": "research", "note": "small clear-roofed unit in row of test structures, glazing bars", "sheet": "sheet_0202"}
+{"case": "k1215", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "grass strip, no structure", "sheet": "sheet_0202"}
+{"case": "k1216", "label": "glass", "frac": 1.0, "conf": "high", "use": "other", "note": "glasshouse in estate/walled garden", "sheet": "sheet_0202"}
+{"case": "k1217", "label": "foil", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "multi-span arched film ~5 m spans with hoop segments; glass/foil", "sheet": "sheet_0202"}
+{"case": "k1218", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "flat-roofed new building", "sheet": "sheet_0203"}
+{"case": "k1219", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "barn with PV", "sheet": "sheet_0203"}
+{"case": "k1220", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "building with dark roof", "sheet": "sheet_0203"}
+{"case": "k1221", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "field strip", "sheet": "sheet_0203"}
+{"case": "k1222", "label": "not", "frac": 0.0, "conf": "high", "use": "na", "note": "shed with opaque roof and PV", "sheet": "sheet_0203"}
+{"case": "k1223", "label": "glass", "frac": 1.0, "conf": "medium", "use": "horticulture", "note": "old weathered glasshouse, patched panes, possibly partly derelict", "sheet": "sheet_0203"}

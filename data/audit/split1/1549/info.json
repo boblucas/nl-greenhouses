@@ -1,0 +1,9 @@
+{
+ "oid": 1549,
+ "area_m2": 7102,
+ "n_superpixels": 60,
+ "gsd_m": 0.16,
+ "province": "Noord-Brabant",
+ "gemeente": "Zundert",
+ "earlier_votes": "Glasshouse complex partly demolished since 2025 (NW neighbour block now cleared). NW ~35 % glass bays still covered (clear, bare soil visible); centre ~25 % two wide foil-covered arched bays (plastic_greenhouse, covered); SE ~40 % stripped: bare frame with torn foil strips over soil (covered=false, changed removed). SE corner strip glazed. | Site under demolition (adjacent NW glasshouse gone since 2025). NW ~60 %: arched foil/glass greenhouse bays still covered (diffuse/clear); SE ~40 %: bays stripped to frame over brown soil with loose white foil strips (cover removed since 2025). Class mix glass/plastic uncertain. | being demolished: NW ~25 % glass Venlo bays (brownish interior) and middle ~35 % large arched foil/plastic spans still covered; SE ~35 % arched spans stripped to bare frame since 2025 with loose foil strips over soil (covered=false, changed removed); small E corner ~5 % glass bays. Adjoining NW complex demolished since 2025"
+}

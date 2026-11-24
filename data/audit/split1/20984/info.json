@@ -1,0 +1,9 @@
+{
+ "oid": 20984,
+ "area_m2": 1493,
+ "n_superpixels": 19,
+ "gsd_m": 0.16,
+ "province": "Limburg",
+ "gemeente": "Peel en Maas",
+ "earlier_votes": "Two structures in one outline: N ~35% double-span arched greenhouse with milky foil/polycarbonate cover (plastic_greenhouse, diffuse); S ~65% Venlo glasshouse with partly drawn screens (dark/white checker, mixed roof), nursery context | N ~35 %: separate arched foil/polycarbonate greenhouse (milky, intact). S ~65 %: glass greenhouse, clear panes with dark interior and open vents, some whitewashed/patched bays, S edge a lower opaque-roofed strip. Two different structures in one outline. | N 35 % multi-span foil greenhouse (plastic_greenhouse, diffuse, covered); S 65 % glass greenhouse with many dark/missing panes in a grid (likely broken), joined by a thin neck"
+}

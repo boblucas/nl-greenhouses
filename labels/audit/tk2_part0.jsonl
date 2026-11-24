@@ -1,0 +1,42 @@
+{"item": 0, "kind": "buffer_tank", "confidence": "medium", "note": "large (~17 m) tall upright steel tank, blue conical seamed roof, long shadow; next to smaller open water tanks and basin; built after AHN"}
+{"item": 1, "kind": "tree", "confidence": "high", "note": "leafless deciduous tree in a row of trees along a path beside greenhouse; speckled AHN canopy"}
+{"item": 2, "kind": "buffer_tank", "confidence": "high", "note": "~15 m silver/white tank with low conical roof against greenhouse edge, pipe bridge into greenhouse, long shadow"}
+{"item": 3, "kind": "tree", "confidence": "high", "note": "leafless roadside tree at entrance; speckled AHN canopy, no structure"}
+{"item": 4, "kind": "building", "confidence": "medium", "note": "~30 m round flat-roofed tall building attached to a lower building with rooftop AC units, on an urban brick plaza with parking; no greenhouse context; likely round hall/theatre"}
+{"item": 5, "kind": "buffer_tank", "confidence": "high", "note": "~22 m tall silver tank with conical roof, paired with larger neighbour tank; under construction in 2025 (bare roofs), greenhouse adjacent; new since AHN"}
+{"item": 6, "kind": "buffer_tank", "confidence": "high", "note": "pair of ~18 m tall insulated silver tanks with conical roofs beside biomass boiler hall (wood/log storage, steam plume 2025); clear AHN rings"}
+{"item": 7, "kind": "tree", "confidence": "high", "note": "tree crown beside a ditch near houses (leafless in 2025); speckled AHN"}
+{"item": 8, "kind": "other_tank", "confidence": "medium", "note": "~11 m tank with dark ribbed roof on a plinth at the corner of a large logistics-type hall, next to a square pump house; looks like a sprinkler water tank, no greenhouse in view"}
+{"item": 9, "kind": "other_tank", "confidence": "high", "note": "white storage tank with spiral stair and roof railing inside a bunded tank farm with extensive pipe racks (oil/chemical terminal); not greenhouse"}
+{"item": 10, "kind": "other_tank", "confidence": "medium", "note": "~11 m silver tank next to small brick pump house beside a large flat-roofed industrial hall with car park; typical sprinkler water tank, no greenhouse in view"}
+{"item": 11, "kind": "tree", "confidence": "high", "note": "leafless tree crown in a back garden along a canal, residential area; speckled AHN"}
+{"item": 12, "kind": "buffer_tank", "confidence": "medium", "note": "~20 m tall insulated silver tank with conical seamed roof, long shadow, on paved yard of a large grey hall with rooftop cooling units; no greenhouse visible in 60 m view so could be an industrial buffer"}
+{"item": 13, "kind": "buffer_tank", "confidence": "high", "note": "other tank of the same biomass-plant pair as item 6: ~19 m tall insulated silver tank with conical roof, wood logs and steam plume nearby, clear AHN ring"}
+{"item": 14, "kind": "tree", "confidence": "high", "note": "dark conifer/tree crown in a residential garden by a canal; textured AHN"}
+{"item": 15, "kind": "tree", "confidence": "high", "note": "leafless tree in a row of street trees beside a greenhouse; speckled AHN blobs"}
+{"item": 16, "kind": "tree", "confidence": "high", "note": "tree crown in a yard between house with swimming pool and a shed/small greenhouse; no tank visible"}
+{"item": 17, "kind": "tree", "confidence": "high", "note": "leafless tree in a row of roadside trees; speckled AHN blobs"}
+{"item": 18, "kind": "buffer_tank", "confidence": "low", "note": "~25 m very tall insulated tank, silver conical clad roof in 2025, scaffolding around it in 2026; on a lawn island at an industrial/energy site with process pipework, no greenhouse in view; could be an industrial process/storage tank"}
+{"item": 19, "kind": "tree", "confidence": "high", "note": "leafless tree in a group of trees on a grass strip between greenhouse and ditch; speckled AHN"}
+{"item": 20, "kind": "buffer_tank", "confidence": "high", "note": "larger tank of the item-5 pair: ~24 m tall insulated silver tank with conical roof and central vent, built 2025 (bare roof then); smaller water tanks and greenhouse alongside"}
+{"item": 21, "kind": "buffer_tank", "confidence": "high", "note": "~25 m tall insulated silver tank with conical roof next to white-roofed energy/CHP building with exhaust stacks, small gas tank nearby, greenhouse at left; clear AHN ring"}
+{"item": 22, "kind": "buffer_tank", "confidence": "high", "note": "~15 m tall white/silver insulated tank with conical roof, very long shadow, piped to adjacent boiler house at greenhouse complex; clear AHN ring"}
+{"item": 23, "kind": "tree", "confidence": "high", "note": "leafless tree in a rural garden/meadow next to a house; speckled AHN"}
+{"item": 24, "kind": "buffer_tank", "confidence": "medium", "note": "~28 m tall blue-painted steel tank with low conical roof, side ladder, small white pressure vessel alongside, fenced on paved yard; no greenhouse in 60 m view so water/process tank possible"}
+{"item": 25, "kind": "tree", "confidence": "high", "note": "leafless roadside tree near woodland edge; speckled AHN"}
+{"item": 26, "kind": "tree", "confidence": "high", "note": "leafless tree beside a house/farm building and driveway, water basin nearby; tree shadow clearly visible"}
+{"item": 27, "kind": "tree", "confidence": "high", "note": "leafless roadside tree in a row (same street as item 17, neighbouring tree); speckled AHN"}
+{"item": 28, "kind": "buffer_tank", "confidence": "medium", "note": "~18 m very tall insulated silver tank with shallow roof, piped to adjacent boiler/CHP building with exhaust plume, another tank nearby; no greenhouse in 60 m view"}
+{"item": 29, "kind": "tree", "confidence": "high", "note": "leafless tree in a residential garden beside a greenhouse; hexagonal garden pavilion nearby, no tank"}
+{"item": 30, "kind": "buffer_tank", "confidence": "medium", "note": "~14 m tall grey-green tank with conical seamed roof (strong lean, long shadow) next to a foil-covered water basin, greenhouse edge at right; built after AHN"}
+{"item": 31, "kind": "buffer_tank", "confidence": "high", "note": "~12 m tall white insulated tank with conical roof, paired with a larger one, beside a boiler/energy hall with stacks; clear AHN rings"}
+{"item": 32, "kind": "tree", "confidence": "medium", "note": "dense evergreen tree crown (foliage texture at 8 cm) between house and small greenhouse at a nursery; AHN inside circle oddly smooth, but no tank visible in either year"}
+{"item": 33, "kind": "tree", "confidence": "high", "note": "tree in a row along a road by a lake, greenhouse across the ditch; speckled AHN blobs"}
+{"item": 34, "kind": "tree", "confidence": "high", "note": "tree crown in a residential back garden; speckled AHN"}
+{"item": 35, "kind": "tree", "confidence": "high", "note": "single tree (yellowing willow-like crown) on grass strip between greenhouse and ditch; speckled AHN"}
+{"item": 36, "kind": "other_tank", "confidence": "high", "note": "white storage tank with spiral stair in a bunded tank farm with pipe racks and further storage tanks (oil/chemical terminal)"}
+{"item": 37, "kind": "tree", "confidence": "high", "note": "leafless roadside tree in a row near greenhouse yard (low wide water silo top-right is not the detection); speckled AHN"}
+{"item": 38, "kind": "buffer_tank", "confidence": "high", "note": "~15 m tall white insulated tank with conical roof, pipe bridge into adjacent new boiler/energy hall with stack; built after AHN"}
+{"item": 39, "kind": "buffer_tank", "confidence": "low", "note": "~19 m tall silver tank with radially ribbed conical roof and central cap, next to barns and a wood-chip bunker (possible biomass boiler); no greenhouse in view; ribbed roof also fits a large grain bin/water tank"}
+{"item": 40, "kind": "buffer_tank", "confidence": "medium", "note": "~11 m tall insulated silver tank with conical roof beside technical building with cooling units, next to large white (greenhouse/packing) hall and a low covered rainwater silo; clear AHN ring"}
+{"item": 41, "kind": "tree", "confidence": "high", "note": "small leafless tree in a row on a verge beside a greenhouse; speckled AHN"}
