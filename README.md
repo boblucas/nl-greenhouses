@@ -50,7 +50,7 @@ definitional: CBS counts cultivated area, we count roofed glass).
 
 | folder | content | used by |
 |---|---|---|
-| `windows/<name>.npz` | 560 hand-labelled 8 cm windows: `rgb`, `mask`, `valid` (+ `ignore`) | `python -m kassen.train` |
+| `windows/<name>.npz` | 560 8 cm windows, labelled by LLM agents (proposal mask corrected per `docs/WINDOWS.md`, then GrabCut-refined; not hand-drawn): `rgb`, `mask`, `valid` (+ `ignore`) | `python -m kassen.train` |
 | `patches/<id>.npz` | 2,750 partial-label patches at 16 cm: `rgb`, `mask`, `weight` (0 = unknown) | `--patches data/train/patches` |
 | `objcls/<id>.npz` + `index.parquet` | 1,677 two-view object crops (training `tr_*`, `al1_*`; gold test `gold_*`) | `tools/objcls.py --tree data/audit/tree_v3.csv` |
 
@@ -104,7 +104,7 @@ table, under `$KASSEN_WORK/sources/` (override the PV file with `KASSEN_PV_BUILD
 
 - Build year and engine signs are single agent judgements; AHN1 (1996–2002) is sparse, so "absent in AHN1" is weak.
 - Tanks are detected in the newest AHN; tanks built after the flight are missed.
-- 3 objects remain "unclear" after the non-greenhouse reviews; 5 research greenhouses on institutional buildings count
+- 7 objects remain "unclear" after the non-greenhouse reviews (3 in ngh1, 4 in ngh2); 5 research greenhouses on institutional buildings count
   as greenhouses.
 
 ## What is in git
